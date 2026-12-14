@@ -1,0 +1,12 @@
+# Links that were broken at the last monthly check. The app hides them; the next check re-tests them.
+https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-penis-and-foreskin-care.pdf|my: Penis and foreskin care|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Asthma_videos_(Chinese_Traditional)_–_氣喘影片/|zhs: Asthma – videos|HTTP 404
+https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-penis-and-foreskin-care.pdf|zht: Penis and foreskin care|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Rashes_(Dinka)_–_Akuɔ̈k/|din: Rashes|HTTP 404
+https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-penis-and-foreskin-care.pdf|fa: Penis and foreskin care|HTTP 404
+https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-penis-and-foreskin-care.pdf|kar: Penis and foreskin care|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Rashes_(Oromo)_–_Shifiiwwan/|om: Rashes|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Rashes_(Punjabi)_–_ਧੱਫੜ_(ਛਪਾਕੀ)/|pa: Rashes|HTTP 404
+https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-penis-and-foreskin-care.pdf|tr: Penis and foreskin care|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Rashes_(Turkish)_–_Döküntü/|tr: Rashes|HTTP 404
+https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Rashes_(Urdu)_–_جلد_پر_دانے_یا_سرخی/|ur: Rashes|HTTP 404

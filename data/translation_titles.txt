@@ -1,0 +1,28 @@
+# How RCH's translated sheets name things -> the English sheet title in sheets.txt.
+# The monthly check uses this to match new translations. Left side is matched loosely (case, punctuation and the language name ignored).
+Asthma: use of spacers|Asthma spacers
+Asthma videos|Asthma – videos
+Challenging behaviour – toddlers and young children|Understanding behaviour – toddlers and young children
+Dehydration|Dehydration in babies and children
+Fever|Fever in children
+Gambling|Gambling - teens and young people
+Gastroenteritis|Gastroenteritis (gastro)
+Head injury – general advice|Head injuries
+Head injury|Head injuries
+Pain-relief medicines for children – paracetamol and ibuprofen|Pain-relief medicine for children – paracetamol and ibuprofen
+Pain relief for children|Pain-relief medicine for children – paracetamol and ibuprofen
+Pain relief|Pain-relief medicine for children – paracetamol and ibuprofen
+Respiratory syncytial virus|Respiratory syncytial virus (RSV)
+RSV|Respiratory syncytial virus (RSV)
+T A|Tonsillectomy and adenoidectomy (T&A) – discharge care
+Burns prevention|Burns and scalds – prevention and first aid
+Choking prevention|Safety: Choking, suffocation and strangulation prevention
+Falls prevention|Safety: Preventing falls
+Home safety|Safety: Around the home
+Outdoor safety|Safety: Backyards and playgrounds
+Poisoning prevention|Safety: Poisoning prevention
+Eczema|Eczema (atopic dermatitis)
+Worms|Worms (threadworms)
+Hand foot and mouth disease|Hand, foot and mouth disease
+HFMD|Hand, foot and mouth disease
+Dog bite prevention|Dog bite prevention

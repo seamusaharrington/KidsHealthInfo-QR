@@ -1,0 +1,18 @@
+# code|English name|native name|RCH index folder (under /kidsinfo/translated-fact-sheets/)|folder name used in sheet URLs|PDF file prefixes
+ar|Arabic|العربية|Arabic_–_العربية|Arabic|arabic
+my|Burmese|မြန်မာ|Burmese_–_မြန်မာ|Burmese|burmese
+cnh|Chin Hakha|Laiholh|Chin_Hakha_–_Laiholh|Chin_Hakha|chin
+zhs|Chinese (Simplified)|简体中文|Chinese_Simplified_–_简体中文|Chinese_Simplified|chinese-simplified
+zht|Chinese (Traditional)|繁體中文|Chinese_Traditional_–_繁體中文|Chinese_Traditional|chinese-traditional
+prs|Dari|دری|Dari_–_دری|Dari|dari
+din|Dinka|Thuɔŋjäŋ|Dinka_–_Thuɔŋjäŋ|Dinka|dinka
+fa|Farsi / Persian|فارسی|Farsi-Persian_–_فارسی|Farsi|farsi,persian
+kar|Karen|ကညီကျိ|Karen_–_ကညီကျိ|Karen|karen
+km|Khmer|ខ្មែរ|Khmer_–_ខ្មែរ|Khmer|khmer
+om|Oromo|Afaan Oromoo|Oromo_–_Afaan_Oromoo|Oromo|oromo
+pa|Punjabi|ਪੰਜਾਬੀ|Punjabi_–_ਪੰਜਾਬੀ|Punjabi|punjabi
+so|Somali|Soomaali|Somali_–_Soomaali|Somali|somali
+tr|Turkish|Türkçe|Turkish_–_Türkçe|Turkish|turkish
+ur|Urdu|اردو|Urdu_–_اردو|Urdu|urdu
+vi|Vietnamese|tiếng Việt|Vietnamese_–_tiếng_Việt|Vietnamese|vietnamese
+vg|Easy Read visual guide|pictures|Visual_guides|Visual_guides|

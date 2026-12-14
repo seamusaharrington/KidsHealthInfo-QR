@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b5d6b">
+<title>Kids Health Info QR Finder</title>
+<meta name="claude:search" content="A searchable list of Royal Children's Hospital Kids Health Info fact sheets that shows a large QR code for any sheet. Clinicians tap a sheet at the bedside and the carer scans it with their phone camera. Many sheets switch between English and translated versions in 16 languages. Sheets can be pinned, bundled into a sequence of codes, shared as a pin code, and laid out as a printable QR sheet. Works like a patient leaflet rack or a lanyard QR card.">
+<style>
+:root{color-scheme:light;
+  --ink:#10242b; --muted:#5b6f76; --line:#dbe5e8; --bg:#f4f8f9; --card:#fff;
+  --brand:#0b5d6b; --brand-2:#0e7a8c; --pin:#c98a00; --danger:#b3261e;
+  --radius:14px; --tap:48px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+.app{max-width:760px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;padding:14px 16px 12px;padding-top:max(14px,env(safe-area-inset-top))}
+.titlebar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:18px;margin:0;font-weight:650;letter-spacing:.1px}
+h1 small{display:block;font-size:12.5px;font-weight:400;opacity:.85;margin-top:2px}
+.iconbtn{background:rgba(255,255,255,.14);border:0;border-radius:10px;min-height:40px;padding:0 12px;color:#fff;font-size:14px}
+.search{margin-top:12px;position:relative}
+.search input{width:100%;height:50px;border-radius:12px;border:0;padding:0 44px 0 16px;font-size:17px;color:var(--ink);outline:none}
+.search input:focus{box-shadow:0 0 0 3px #7fd3df}
+.search .clear{position:absolute;right:6px;top:5px;width:40px;height:40px;border:0;background:none;font-size:22px;color:var(--muted);display:none}
+.tabs{display:flex;gap:6px;margin-top:10px}
+.tab{flex:1;min-height:40px;border:0;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:14.5px;font-weight:550}
+.tab[aria-selected=true]{background:#fff;color:var(--brand)}
+.tab .count{font-weight:400;opacity:.75}
+main{flex:1;padding:10px 12px 120px}
+.hint{color:var(--muted);font-size:14px;padding:10px 6px}
+.list{list-style:none;margin:0;padding:0;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.row{display:flex;align-items:stretch;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .main{flex:1;text-align:left;background:none;border:0;padding:12px 14px;min-height:var(--tap);display:flex;flex-direction:column;justify-content:center}
+.row .main:active,.row .main:hover{background:#eef6f7}
+.row .t{font-size:16px;line-height:1.3}
+.row .sub{font-size:13px;color:var(--muted);margin-top:2px}
+.row .act{width:52px;border:0;background:none;font-size:22px;color:#9fb0b5;border-left:1px solid var(--line)}
+.row .act.on{color:var(--pin)}
+.row .sub .tr{color:var(--brand-2);font-weight:550}
+.lrow .main{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+.lrow .nat{color:var(--muted);font-size:15px}
+.lrow .cnt{font-size:13px;color:var(--muted);white-space:nowrap}
+.row .act.add.on{color:var(--brand-2)}
+.row .act:hover{background:#f6fafb}
+mark{background:#fff1b8;color:inherit;border-radius:3px}
+.section{font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:16px 6px 6px;font-weight:600}
+.empty{background:var(--card);border:1px dashed #b9cbd0;border-radius:var(--radius);padding:22px 18px;color:var(--muted);font-size:15px;line-height:1.5}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px}
+.btn{min-height:44px;border-radius:11px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:15px}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.bundle{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 12px;padding-bottom:max(10px,env(safe-area-inset-bottom));pointer-events:none}
+.bundle .inner{pointer-events:auto;max-width:736px;margin:0 auto;background:var(--ink);color:#fff;border-radius:16px;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.bundle .lbl{flex:1;font-size:15px}
+.bundle button{min-height:44px;border:0;border-radius:11px;padding:0 14px;font-size:15px}
+.bundle .go{background:#7fd3df;color:var(--ink);font-weight:650}
+.bundle .x{background:rgba(255,255,255,.14);color:#fff}
+footer{color:var(--muted);font-size:12.5px;text-align:center;padding:8px 16px 24px;line-height:1.5}
+footer a{color:var(--brand)}
+
+/* QR overlay */
+.qr{position:fixed;inset:0;z-index:20;background:#fff;display:none;flex-direction:column;align-items:center;padding:max(14px,env(safe-area-inset-top)) 16px max(14px,env(safe-area-inset-bottom))}
+.qr.open{display:flex}
+.qr .top{width:100%;max-width:640px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qr .top .btn{background:#f1f5f6;border-color:#f1f5f6}
+.qr .step{font-size:14px;color:var(--muted)}
+.qr .body{flex:1;width:100%;max-width:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:0}
+.qr .code{width:min(84vw,54vh,520px);aspect-ratio:1}
+.qr .code svg{width:100%;height:100%;display:block}
+.qr .name{font-size:clamp(20px,3.4vw,28px);font-weight:650;text-align:center;line-height:1.25;max-width:600px}
+.qr .langs{display:flex;gap:6px;overflow-x:auto;width:100%;max-width:640px;padding:2px 2px 6px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.chip{flex:none;min-height:40px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:0 13px;font-size:14px;white-space:nowrap;scroll-snap-align:start}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip .n{opacity:.7;margin-left:5px}
+.qr .lang{font-size:15px;font-weight:600;color:var(--brand);text-align:center;min-height:1.2em}
+.qr .note{font-size:14px;color:#8a5a00;background:#fff6dc;border-radius:8px;padding:6px 10px;text-align:center}
+.qr .say{font-size:15px;color:var(--muted);text-align:center}
+.qr .url{font-size:12.5px;color:var(--muted);word-break:break-all;text-align:center;max-width:600px}
+.qr .nav{width:100%;max-width:640px;display:flex;gap:8px}
+.qr .nav .btn{flex:1;min-height:52px;font-size:16px}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-size:14.5px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+
+/* QR sheet (screen + print) */
+#printSheet{display:none;background:#fff;padding:16px;max-width:900px;margin:0 auto}
+body.sheet .app,body.sheet .bundle{display:none}
+body.sheet #printSheet{display:block}
+.ps-bar{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
+.ps-note{font-size:13px;color:var(--muted);margin:0 0 14px}
+.ps-head{font-weight:650;font-size:18px;margin:0 0 4px}
+.ps-sub{font-size:13px;color:#444;margin:0 0 14px}
+.ps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
+.ps-item{text-align:center;font-size:13px;line-height:1.25}
+.ps-item svg{width:100%;height:auto;display:block;margin-bottom:4px}
+.imp{position:fixed;inset:0;z-index:25;background:rgba(10,30,36,.45);display:none;align-items:center;justify-content:center;padding:16px}
+.imp.open{display:flex}
+.imp .box{background:#fff;border-radius:16px;padding:18px;width:100%;max-width:520px}
+.imp h2{margin:0 0 6px;font-size:18px}
+.imp p{margin:0 0 10px;color:var(--muted);font-size:14.5px;line-height:1.45}
+.imp textarea{width:100%;min-height:96px;font:15px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--line);border-radius:10px;padding:10px}
+.imp .row2{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff}
+  .app,.qr,.bundle,.toast,.imp,.ps-bar,.ps-note{display:none!important}
+  #printSheet{display:block!important;padding:0;max-width:none}
+  .ps-head{font-size:14pt}
+  .ps-grid{grid-template-columns:repeat(4,1fr);gap:6mm 5mm}
+  .ps-item{break-inside:avoid;font-size:9.5pt}
+}
+@media (min-width:700px){ main{padding-left:16px;padding-right:16px} }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="titlebar">
+      <h1>Kids Health Info QR Finder<small>Show the code, carer scans with their phone camera</small></h1>
+    </div>
+    <div class="search">
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Search, e.g. croup or wheeze" aria-label="Search fact sheets">
+      <button class="clear" id="clear" aria-label="Clear search">×</button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="pinned" aria-selected="false">★ Pinned <span class="count" id="pinCount"></span></button>
+      <button class="tab" role="tab" data-tab="all" aria-selected="true">All A–Z</button>
+      <button class="tab" role="tab" data-tab="lang" aria-selected="false">By language</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    Links go to the Royal Children's Hospital Melbourne <a href="https://www.rch.org.au/kidsinfo/fact_sheets/" target="_blank" rel="noopener">Kids Health Info</a> site. Content belongs to RCH.<br>
+    Fact sheet list captured __CAPTURED__ (__COUNT__ sheets). Pins are saved on this device only.
+  </footer>
+</div>
+
+<div class="bundle" id="bundle" hidden>
+  <div class="inner">
+    <span class="lbl" id="bundleLbl"></span>
+    <button class="x" id="bundleClear">Clear</button>
+    <button class="go" id="bundleGo">Show codes</button>
+  </div>
+</div>
+
+<div class="qr" id="qr" role="dialog" aria-modal="true" aria-labelledby="qrName">
+  <div class="top">
+    <button class="btn" id="qrClose">✕ Close</button>
+    <span class="step" id="qrStep"></span>
+    <button class="btn" id="qrPin">☆ Pin</button>
+  </div>
+  <div class="body">
+    <div class="code" id="qrCode"></div>
+    <div class="name" id="qrName"></div>
+    <div class="lang" id="qrLang"></div>
+    <div class="note" id="qrNote" hidden></div>
+    <div class="langs" id="qrLangs" role="group" aria-label="Language"></div>
+    <div class="say">Open your phone camera and point it at the code</div>
+    <a class="url" id="qrUrl" target="_blank" rel="noopener"></a>
+  </div>
+  <div class="nav" id="qrNav">
+    <button class="btn" id="qrPrev">‹ Previous</button>
+    <button class="btn" id="qrNext">Next ›</button>
+  </div>
+</div>
+
+<div class="imp" id="imp" role="dialog" aria-modal="true" aria-labelledby="impTitle">
+  <div class="box">
+    <h2 id="impTitle">Import pins</h2>
+    <p>Paste a pin code from a colleague (it starts with KHIQR:). The sheets are added to your existing pins.</p>
+    <textarea id="impText" spellcheck="false" aria-label="Pin code"></textarea>
+    <div class="row2"><button class="btn" id="impCancel">Close</button><button class="btn primary" id="impDo">Add pins</button></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<div id="printSheet"></div>
+
+<script>
+/* QR encoder: Kazuhiko Arase's QRCode for JavaScript (MIT licence), via qrcode-terminal */
+__QRLIB__
+</script>
+<script>
+(function(){
+"use strict";
+var BASE = "https://www.rch.org.au";
+var SHEETS = __DATA__;   // [{t:title, p:path, a:[aliases]}]
+var LANGMETA = __LANGS__;   // [{c:code, en, nat, p:index path}]
+
+/* ---------- data prep ---------- */
+function norm(s){
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+          .replace(/[\u2013\u2014]/g,"-").replace(/[\u2018\u2019']/g,"").replace(/&/g,"and").replace(/[^a-z0-9]+/g," ").trim();
+}
+function fullUrl(p){ return encodeURI(BASE + p); }
+var LANG = {}; LANGMETA.forEach(function(l){ LANG[l.c] = l; l.words = norm(l.en).split(" "); });
+SHEETS.forEach(function(s){
+  s.id = s.id || s.p; s.url = s.p ? fullUrl(s.p) : null; s.tr = s.tr || {};
+  s.nt = norm(s.t); s.na = s.a.map(norm); s.nk = norm(s.k||"");
+  s.langs = LANGMETA.filter(function(l){ return s.tr[l.c]; }).map(function(l){ return l.c; });
+});
+// RCH's own per-language index pages, kept so they can still be shown or pinned
+var LANGS = LANGMETA.map(function(l){
+  return {id:l.p, p:l.p, url:fullUrl(l.p), t:"All "+l.en+" sheets (RCH list)", a:[], na:[], nk:"", tr:{}, langs:[], idxOf:l.c, nt:norm("all "+l.en+" sheets rch list")};
+});
+LANGMETA.forEach(function(l){ l.n = SHEETS.filter(function(s){ return s.tr[l.c]; }).length; });
+var BYID = {};
+SHEETS.concat(LANGS).forEach(function(s){ BYID[s.id] = s; });
+function langByTerm(t){
+  if(t.length<4) return null;
+  for(var i=0;i<LANGMETA.length;i++){
+    var L = LANGMETA[i];
+    if(L.c==="vg") continue;
+    if(L.words.some(function(w){ return w===t || (t.length>=5 && w.indexOf(t)===0); })) return L;
+  }
+  return null;
+}
+
+/* ---------- storage (per device) ---------- */
+var KEY = "khi-qr-pins-v1";
+function loadPins(){ try{ var v = JSON.parse(localStorage.getItem(KEY)||"[]"); return Array.isArray(v)?v.filter(function(id){return BYID[id];}):[]; }catch(e){ return []; } }
+function savePins(){ try{ localStorage.setItem(KEY, JSON.stringify(pins)); }catch(e){} }
+var pins = loadPins();
+var bundle = [];
+var tab = "all";
+var langSel = null;   // language chosen on the By language tab
+
+/* Shared pin sets: #pins=<path>,<path> */
+(function importFromHash(){
+  var m = /(?:^#|&)pins=([^&]*)/.exec(location.hash||"");
+  if(!m) return;
+  var ids = decodeURIComponent(m[1]).split(",").filter(function(id){ return BYID[id]; });
+  var added = 0;
+  ids.forEach(function(id){ if(pins.indexOf(id)<0){ pins.push(id); added++; } });
+  savePins();
+  if(ids.length){ tab = "pinned"; setTimeout(function(){ toast(added ? "Added "+added+" shared pin"+(added>1?"s":"") : "Shared pins already on this device"); },300); }
+  try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){}
+})();
+
+/* ---------- QR rendering ---------- */
+function qrSvg(text, quiet, ecc){
+  quiet = quiet==null ? 4 : quiet;
+  // On-screen codes can't get scuffed, so long addresses use level L to keep the code less dense
+  var level = ecc || (text.length>150 ? QRErrorCorrectLevel.L : QRErrorCorrectLevel.M);
+  var q = new QRCode(-1, level);
+  q.addData(text); q.make();
+  var n = q.getModuleCount(), size = n + quiet*2, d = "";
+  for(var r=0;r<n;r++){
+    var c=0;
+    while(c<n){
+      if(q.isDark(r,c)){ var s=c; while(c<n && q.isDark(r,c)) c++; d += "M"+(s+quiet)+" "+(r+quiet)+"h"+(c-s)+"v1h-"+(c-s)+"z"; }
+      else c++;
+    }
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+size+' '+size+'" shape-rendering="crispEdges" role="img" aria-label="QR code"><rect width="100%" height="100%" fill="#fff"/><path d="'+d+'" fill="#000"/></svg>';
+}
+
+/* ---------- search ---------- */
+function score(item, terms){
+  // every term must match title, alias or URL slug; rank title-prefix highest
+  var hay = item.nt + " | " + item.na.join(" | ") + " | " + item.nk;
+  var total = 0;
+  for(var i=0;i<terms.length;i++){
+    var t = terms[i], idx = hay.indexOf(t);
+    if(idx<0) return -1;
+    var ti = item.nt.indexOf(t);
+    if(ti===0) total += 100;
+    else if(ti>0 && item.nt.charAt(ti-1)===" ") total += 60;
+    else if(ti>0) total += 30;
+    else total += 15; // alias only
+  }
+  return total - item.nt.length*0.05;
+}
+function matchedAlias(item, terms){
+  if(terms.every(function(t){ return item.nt.indexOf(t)>=0; })) return null;
+  for(var i=0;i<item.a.length;i++){
+    var na = item.na[i];
+    if(terms.every(function(t){ return na.indexOf(t)>=0 || item.nt.indexOf(t)>=0; })) return item.a[i];
+  }
+  return null;
+}
+function esc(s){ return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+function highlight(text, terms){
+  var out = esc(text);
+  if(!terms.length) return out;
+  // highlight on a plain-ascii shadow, mapping indices 1:1 where possible
+  terms.forEach(function(t){
+    if(t.length<2) return;
+    var re = new RegExp("("+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/ /g,"[^a-z0-9]+")+")","ig");
+    out = out.replace(/(<[^>]*>)|([^<]+)/g, function(m, tag, txt){ return tag ? tag : txt.replace(re,"<mark>$1</mark>"); });
+  });
+  return out;
+}
+
+/* ---------- render ---------- */
+var $ = function(id){ return document.getElementById(id); };
+var main = $("main"), qInput = $("q");
+
+function trLabel(item){
+  var n = item.langs.filter(function(c){ return c!=="vg"; }).length, vg = item.tr.vg;
+  if(!n && !vg) return "";
+  return '<span class="tr">'+(n ? (item.url ? "Also in " : "In ")+n+" language"+(n>1?"s":"") : "")+(vg ? (n?" + ":"")+"Easy Read guide" : "")+'</span>';
+}
+function rowHtml(item, terms, opts){
+  opts = opts || {};
+  var pinned = pins.indexOf(item.id)>=0, inB = bundle.indexOf(item.id)>=0;
+  var alias = terms.length ? matchedAlias(item, terms) : null;
+  var allInTitle = terms.every(function(t){ return item.nt.indexOf(t)>=0; });
+  var sub;
+  if(opts.lang){
+    var tp = item.tr[opts.lang];
+    sub = '<span class="tr">'+esc(LANG[opts.lang].en)+' version'+(/\.pdf$/i.test(tp)?' (PDF)':'')+'</span>';
+  } else {
+    sub = alias ? "Also listed as: "+highlight(alias, terms)
+        : (terms.length && !allInTitle ? "Matches search term" : (opts.sub||""));
+    var tl = trLabel(item);
+    if(tl) sub = sub ? sub+" · "+tl : tl;
+  }
+  return '<li class="row" data-id="'+esc(item.id)+'"'+(opts.lang?' data-lang="'+opts.lang+'"':'')+'>'+
+    '<button class="main" data-act="show"><span class="t">'+highlight(item.t, terms)+'</span>'+(sub?'<span class="sub">'+sub+'</span>':'')+'</button>'+
+    '<button class="act add'+(inB?' on':'')+'" data-act="bundle" aria-label="'+(inB?'Remove from':'Add to')+' bundle" title="'+(inB?'Remove from':'Add to')+' bundle">'+(inB?'✓':'+')+'</button>'+
+    '<button class="act pin'+(pinned?' on':'')+'" data-act="pin" aria-label="'+(pinned?'Unpin':'Pin')+'" title="'+(pinned?'Unpin':'Pin')+'">'+(pinned?'★':'☆')+'</button>'+
+  '</li>';
+}
+
+function render(){
+  document.querySelectorAll(".tab").forEach(function(b){ b.setAttribute("aria-selected", b.dataset.tab===tab ? "true":"false"); });
+  $("pinCount").textContent = pins.length ? "("+pins.length+")" : "";
+  var raw = qInput.value, terms = norm(raw).split(" ").filter(Boolean);
+  var qLang = null;
+  terms = terms.filter(function(t){ var L = !qLang && langByTerm(t); if(L){ qLang = L; return false; } return true; });
+  $("clear").style.display = raw ? "block" : "none";
+  var html = "";
+
+  if(qLang && !terms.length){
+    html = langListHtml(qLang);
+  } else if(terms.length){
+    // searching always covers everything, pinned first
+    var pool = qLang ? SHEETS.filter(function(s){ return s.tr[qLang.c]; }) : SHEETS.concat(LANGS);
+    var res = pool.map(function(s){ return {s:s, sc:score(s,terms)}; }).filter(function(x){ return x.sc>=0; });
+    var partial = false;
+    if(!res.length && terms.length>1){
+      // no sheet has every word: fall back to sheets matching most of them
+      partial = true;
+      res = pool.map(function(s){ var n=0, sc=0; terms.forEach(function(t){ var v=score(s,[t]); if(v>=0){ n++; sc+=v; } }); return {s:s, sc:n*1000+sc, n:n}; })
+        .filter(function(x){ return x.n>0; });
+    }
+    res = res
+      .sort(function(a,b){ var pa = pins.indexOf(a.s.id)>=0, pb = pins.indexOf(b.s.id)>=0; if(pa!==pb) return pa?-1:1; return b.sc-a.sc || a.s.t.localeCompare(b.s.t); });
+    if(!res.length){
+      html = qLang ? '<div class="empty">No '+esc(qLang.en)+' translation matches that. Search without the language name to find the English sheet, then check its language options.</div>' : '<div class="empty">No fact sheet matches “'+esc(raw)+'”. Try a simpler word (e.g. “fracture” rather than “broken wrist cast”), or <a href="https://www.rch.org.au/kidsinfo/fact_sheets/" target="_blank" rel="noopener">browse the RCH site</a>.</div>';
+    } else {
+      html = '<div class="hint">'+(partial?'No sheet matches every word. Closest: ':'')+res.length+' match'+(res.length>1?'es':'')+(qLang?' in '+esc(qLang.en):'')+'. Tap a sheet to show its QR code.</div><ul class="list">'+
+        res.slice(0,80).map(function(x){ return rowHtml(x.s, terms, qLang?{lang:qLang.c}:{}); }).join("")+'</ul>';
+    }
+  } else if(tab==="pinned"){
+    if(!pins.length){
+      html = '<div class="empty"><b>No pinned sheets yet.</b><br>Tap ☆ next to any fact sheet to pin it here. Pinned sheets also come first in search results.<br><br>Once you have a set, you can share it with colleagues as a pin code, or lay it out as a QR sheet to print for the wall or a lanyard.</div>'+
+        '<div class="toolbar"><button class="btn" data-tool="import">Import pins from a colleague</button></div>';
+    } else {
+      html = '<div class="toolbar">'+
+        '<button class="btn" data-tool="share">Copy pin code</button>'+
+        '<button class="btn" data-tool="import">Import pins</button>'+
+        '<button class="btn" data-tool="print">QR sheet</button>'+
+        '<button class="btn" data-tool="bundleAll">Add all to bundle</button>'+
+        '<button class="btn" data-tool="clearPins">Clear pins</button></div>'+
+        '<ul class="list">'+pins.map(function(id){ return rowHtml(BYID[id], [], {sub: BYID[id].p.indexOf("translated")>=0?"Translated sheets":""}); }).join("")+'</ul>';
+    }
+  } else if(tab==="lang"){
+    if(langSel) html = langListHtml(LANG[langSel], true);
+    else html = '<div class="hint">Choose the family’s language to see every sheet RCH has translated into it. You can also type a language into search, e.g. “croup arabic”.</div><ul class="list">'+
+      LANGMETA.map(function(l){
+        return '<li class="row lrow"><button class="main" data-act="lang" data-code="'+l.c+'"><span class="t">'+esc(l.en)+' <span class="nat">'+esc(l.nat)+'</span></span><span class="cnt">'+l.n+' sheet'+(l.n>1?'s':'')+' ›</span></button></li>';
+      }).join("")+'</ul>';
+  } else {
+    var letter = "", parts = ['<div class="hint">Tap a sheet to show its QR code. <b>+</b> adds it to a bundle of several codes. <b>☆</b> pins it to your Pinned tab.</div>'];
+    SHEETS.slice().sort(function(a,b){ return a.t.localeCompare(b.t,"en",{sensitivity:"base"}); }).forEach(function(s){
+      var L = s.t.charAt(0).toUpperCase();
+      if(L!==letter){ if(letter) parts.push("</ul>"); letter=L; parts.push('<div class="section">'+L+'</div><ul class="list">'); }
+      parts.push(rowHtml(s, []));
+    });
+    parts.push("</ul>");
+    html = parts.join("");
+  }
+  main.innerHTML = html;
+  renderBundle();
+}
+
+function langListHtml(L, back){
+  var list = SHEETS.filter(function(s){ return s.tr[L.c]; }).sort(function(a,b){ return a.t.localeCompare(b.t); });
+  var idx = BYID[L.p];
+  return (back ? '<div class="toolbar"><button class="btn" data-tool="langBack">‹ All languages</button></div>' : '')+
+    '<div class="section">'+esc(L.en)+' · '+esc(L.nat)+'</div>'+
+    '<div class="hint">Tap a sheet to show the QR code for the '+esc(L.en)+' version. In the QR view you can switch to English or another language.</div>'+
+    '<ul class="list">'+list.map(function(s){ return rowHtml(s, [], {lang:L.c}); }).join("")+'</ul>'+
+    '<div class="section">Other</div><ul class="list">'+rowHtml(idx, [], {sub:"RCH’s own page for this language, in case new sheets have been added"})+'</ul>';
+}
+
+function renderBundle(){
+  var b = $("bundle");
+  if(!bundle.length){ b.hidden = true; return; }
+  b.hidden = false;
+  $("bundleLbl").textContent = bundle.length+" sheet"+(bundle.length>1?"s":"")+" in bundle";
+}
+
+/* ---------- actions ---------- */
+function togglePin(id){
+  var i = pins.indexOf(id);
+  if(i>=0){ pins.splice(i,1); toast("Unpinned"); } else { pins.push(id); toast("Pinned"); }
+  savePins();
+}
+function toggleBundle(id){
+  var i = bundle.indexOf(id);
+  if(i>=0) bundle.splice(i,1); else bundle.push(id);
+}
+
+main.addEventListener("click", function(e){
+  var tool = e.target.closest("[data-tool]");
+  if(tool){ runTool(tool.dataset.tool); return; }
+  var btn = e.target.closest("[data-act]"); if(!btn) return;
+  if(btn.dataset.act==="lang"){ langSel = btn.dataset.code; render(); window.scrollTo(0,0); return; }
+  var row = btn.closest(".row"), id = row.dataset.id, act = btn.dataset.act;
+  if(act==="show") openQr([id],0,row.dataset.lang||null);
+  else if(act==="pin"){ togglePin(id); render(); }
+  else if(act==="bundle"){ toggleBundle(id); render(); }
+});
+
+function runTool(t){
+  if(t==="share"){
+    copyText(pinCode(pins), "Pin code copied. A colleague pastes it into Import pins.");
+  } else if(t==="import"){ openImport(); }
+  else if(t==="print"){ printSheet(pins); }
+  else if(t==="langBack"){ langSel = null; render(); }
+  else if(t==="bundleAll"){ pins.forEach(function(id){ if(bundle.indexOf(id)<0) bundle.push(id); }); render(); }
+  else if(t==="clearPins"){
+    if(clearArmed){ pins = []; savePins(); clearArmed=false; render(); toast("Pins cleared"); }
+    else { clearArmed = true; toast("Tap “Clear pins” again to confirm"); setTimeout(function(){ clearArmed=false; },3000); }
+  }
+}
+var clearArmed = false;
+
+function copyText(text, msg){
+  function fallback(){
+    var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+    var ok=false; try{ ok = document.execCommand("copy"); }catch(e){}
+    document.body.removeChild(ta);
+    if(ok) toast(msg); else openImport(text);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ toast(msg); }, fallback); }
+  else fallback();
+}
+
+function slugOf(id){ return id.replace(/\/$/,"").split("/").pop(); }
+function pinCode(ids){ return "KHIQR:" + ids.map(slugOf).join(","); }
+function parsePinCode(text){
+  var m = /pins=([^&\s]+)/.exec(text), list;
+  if(m) list = decodeURIComponent(m[1]).split(",").map(slugOf);
+  else list = text.replace(/^\s*KHIQR:/i,"").split(/[,\s]+/);
+  var bySlug = {}; Object.keys(BYID).forEach(function(id){ bySlug[slugOf(id).toLowerCase()] = id; });
+  return list.map(function(x){ return bySlug[x.trim().toLowerCase()]; }).filter(Boolean);
+}
+function openImport(prefill){
+  var d = $("imp"); $("impText").value = prefill || "";
+  $("impTitle").textContent = prefill ? "Copy this pin code" : "Import pins";
+  $("impDo").hidden = !!prefill;
+  d.classList.add("open"); setTimeout(function(){ $("impText").focus(); $("impText").select(); },30);
+}
+$("impCancel").addEventListener("click", function(){ $("imp").classList.remove("open"); });
+$("impDo").addEventListener("click", function(){
+  var ids = parsePinCode($("impText").value), added = 0;
+  ids.forEach(function(id){ if(pins.indexOf(id)<0){ pins.push(id); added++; } });
+  savePins(); $("imp").classList.remove("open"); tab = "pinned"; qInput.value=""; render();
+  toast(ids.length ? (added ? "Added "+added+" pin"+(added>1?"s":"") : "Those pins are already here") : "No fact sheets recognised in that code");
+});
+function printSheet(ids){
+  var items = ids.map(function(id){ return BYID[id]; });
+  $("printSheet").innerHTML = '<div class="ps-bar"><button class="btn" id="psClose">✕ Close</button><button class="btn primary" id="psPrint">Print</button></div><p class="ps-note">If Print does nothing, you are viewing this inside another page. Open the standalone file in Chrome or Edge, or take a screenshot.</p><p class="ps-head">Kids Health Info fact sheets — scan with your phone camera</p>'+
+    '<p class="ps-sub">Royal Children’s Hospital Melbourne · rch.org.au/kidsinfo · printed '+new Date().toLocaleDateString("en-AU")+'</p>'+
+    '<div class="ps-grid">'+items.map(function(s){ var u = s.url || fullUrl(s.tr[s.langs[0]]); return '<div class="ps-item">'+qrSvg(u,2,QRErrorCorrectLevel.M)+esc(s.t)+(s.url?'':' ('+esc(LANG[s.langs[0]].en)+')')+'</div>'; }).join("")+'</div>';
+  document.body.classList.add("sheet");
+  $("psClose").addEventListener("click", function(){ document.body.classList.remove("sheet"); });
+  $("psPrint").addEventListener("click", function(){ try{ window.print(); }catch(e){} });
+  window.scrollTo(0,0);
+}
+
+document.querySelectorAll(".tab").forEach(function(b){
+  b.addEventListener("click", function(){ if(b.dataset.tab==="lang" && tab==="lang") langSel = null; tab = b.dataset.tab; qInput.value = ""; render(); window.scrollTo(0,0); });
+});
+qInput.addEventListener("input", render);
+qInput.addEventListener("keydown", function(e){
+  if(e.key==="Enter"){ var first = main.querySelector(".row[data-id]"); if(first) openQr([first.dataset.id],0,first.dataset.lang||null); }
+  if(e.key==="Escape"){ qInput.value=""; render(); }
+});
+$("clear").addEventListener("click", function(){ qInput.value=""; render(); qInput.focus(); });
+$("bundleClear").addEventListener("click", function(){ bundle = []; render(); });
+$("bundleGo").addEventListener("click", function(){ openQr(bundle.slice(),0,(tab==="lang" && langSel) ? langSel : null); });
+
+/* ---------- QR overlay ---------- */
+var view = {ids:[], i:0, lang:null};
+function openQr(ids, i, lang){
+  view.ids = ids; view.i = i; view.lang = lang || null;
+  drawQr();
+  $("qr").classList.add("open");
+  document.body.style.overflow = "hidden";
+  try{ history.pushState({qr:1},""); }catch(e){}
+}
+function drawQr(){
+  var s = BYID[view.ids[view.i]];
+  var want = view.lang, shown = null, note = "";
+  if(want && s.tr[want]) shown = want;
+  else if(want && s.url) note = "No "+LANG[want].en+" version of this sheet. Showing English.";
+  else if(!s.url){ shown = (want && s.tr[want]) ? want : s.langs[0]; if(!want) note = "This sheet is only available in translation."; }
+  if(shown && s.trn && s.trn[shown]) note = s.trn[shown];
+  var url = shown ? fullUrl(s.tr[shown]) : s.url;
+  $("qrCode").innerHTML = qrSvg(url);
+  $("qrName").textContent = s.t;
+  $("qrLang").textContent = shown ? LANG[shown].en+" · "+LANG[shown].nat+(/\.pdf$/i.test(s.tr[shown])?" · PDF":"") : (s.langs.length ? "English" : "");
+  $("qrNote").hidden = !note; $("qrNote").textContent = note;
+  var chips = (s.url ? [{c:"", en:"English", nat:""}] : []).concat(s.langs.map(function(c){ return LANG[c]; }));
+  $("qrLangs").innerHTML = chips.length>1 ? chips.map(function(l){
+    var on = (l.c||null)===(shown||null);
+    return '<button class="chip'+(on?' on':'')+'" data-lang="'+l.c+'" aria-pressed="'+on+'">'+esc(l.en)+(l.nat && l.c!=="vg"?'<span class="n">'+esc(l.nat)+'</span>':'')+'</button>';
+  }).join("") : "";
+  var onChip = $("qrLangs").querySelector(".chip.on"); if(onChip) onChip.scrollIntoView({block:"nearest",inline:"center"});
+  var short = decodeURI(url).replace(/^https:\/\/www\./,"");
+  $("qrUrl").textContent = short.length>90 ? short.slice(0,87)+"…" : short;
+  $("qrUrl").href = url;
+  var pinned = pins.indexOf(s.id)>=0;
+  $("qrPin").textContent = pinned ? "★ Pinned" : "☆ Pin";
+  var multi = view.ids.length>1;
+  $("qrNav").style.visibility = multi ? "visible" : "hidden";
+  $("qrStep").textContent = multi ? (view.i+1)+" of "+view.ids.length : "";
+  $("qrPrev").disabled = view.i===0;
+  $("qrNext").disabled = view.i===view.ids.length-1;
+}
+function closeQr(fromPop){
+  if(!$("qr").classList.contains("open")) return;
+  $("qr").classList.remove("open");
+  document.body.style.overflow = "";
+  if(!fromPop){ try{ history.back(); }catch(e){} }
+  render();
+}
+$("qrClose").addEventListener("click", function(){ closeQr(false); });
+$("qrLangs").addEventListener("click", function(e){
+  var c = e.target.closest(".chip"); if(!c) return;
+  view.lang = c.dataset.lang || null; drawQr();
+});
+$("qrPin").addEventListener("click", function(){ togglePin(view.ids[view.i]); drawQr(); });
+$("qrPrev").addEventListener("click", function(){ if(view.i>0){ view.i--; drawQr(); } });
+$("qrNext").addEventListener("click", function(){ if(view.i<view.ids.length-1){ view.i++; drawQr(); } });
+window.addEventListener("popstate", function(){ closeQr(true); });
+document.addEventListener("keydown", function(e){
+  if(!$("qr").classList.contains("open")) return;
+  if(e.key==="Escape") closeQr(false);
+  if(e.key==="ArrowRight") $("qrNext").click();
+  if(e.key==="ArrowLeft") $("qrPrev").click();
+});
+(function swipe(){
+  var x0=null;
+  $("qr").addEventListener("touchstart", function(e){ x0 = e.target.closest("#qrLangs") ? null : e.touches[0].clientX; }, {passive:true});
+  $("qr").addEventListener("touchend", function(e){
+    if(x0===null) return; var dx = e.changedTouches[0].clientX - x0; x0=null;
+    if(Math.abs(dx)>60){ (dx<0 ? $("qrNext") : $("qrPrev")).click(); }
+  }, {passive:true});
+})();
+
+var tt;
+function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(function(){ t.classList.remove("show"); },2200); }
+
+window.KHIQR = {qrSvg:qrSvg, sheets:SHEETS, fullUrl:fullUrl};   // for testing
+if(tab==="all" && pins.length) tab = "pinned";
+render();
+})();
+</script>
+</body>
+</html>

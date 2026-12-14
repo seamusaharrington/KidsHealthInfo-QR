@@ -1,0 +1,16 @@
+{
+  "name": "Kids Health Info QR Finder",
+  "short_name": "KHI QR",
+  "description": "Show a QR code for any RCH Kids Health Info fact sheet, in English or translation, for carers to scan at the bedside.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f8f9",
+  "theme_color": "#0b5d6b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

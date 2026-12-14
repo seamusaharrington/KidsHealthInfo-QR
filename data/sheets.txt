@@ -1,0 +1,709 @@
+# Primary: Title|path (relative to https://www.rch.org.au/kidsinfo/fact_sheets/ unless starting with /)
+# Alias:   Alias>Target title
+Anxiety in children|/kidsinfo/anxiety/
+Abdominal pain|Abdominal_pain/
+Acne and teen skin health|Acne_and_teen_skin_health/
+Acquired brain injury (ABI)|Acquired_Brain_Injury_ABI/
+Addiction>Alcohol and drug use in teens
+Adenoidectomy>Day surgery: Adenoidectomy – discharge care
+ADHD>Attention deficit hyperactivity disorder (ADHD)
+Adrenal crisis|Adrenal_crisis/
+Alcohol and drug use in teens|Alcohol_and_drug_use_in_teens/
+Allergic and anaphylactic reactions|Allergic_and_anaphylactic_reactions/
+Alternative and augmentative communication|Alternative_and_augmentative_communication/
+Amnesia>Brain injury - Post Traumatic Amnesia PTA
+Analgesia>Pain-relief medicine for children – paracetamol and ibuprofen
+Anaphylaxis>Allergic and anaphylactic reactions
+Ankle sprains|Ankle_sprains/
+Anorectal Manometry|Anorectal_Manometry/
+Anorexia Nervosa>Eating disorders
+Antibiotic resistance|Antibiotic_resistance/
+Antibiotics|Antibiotics/
+Aphasia>Language disorders - aphasia
+Appendicitis|Appendicitis/
+Arm injury>Fracture care: arm
+Aspen collar>Hard collar (Aspen collar)
+Asthma|Asthma/
+Asthma – videos|asthma-videos/
+Asthma spacers|Asthma_use_of_spacers/
+Attention and concentration>Brain injury - Attention and concentration
+Attention deficit hyperactivity disorder (ADHD)|Attention_deficit_hyperactivity_disorder_ADHD/
+Attention deficit hyperactivity disorder (ADHD) – advice for school and home|ADHD_ways_to_help_children_at_school_and_home/
+Augmentative and alternative communication>Alternative and augmentative communication
+Australian health system>Navigating the Australian health system
+Autism|Autism/
+Autoimmune hepatitis (AIH)|Autoimmune_hepatitis/
+Autoinjector>Allergic and anaphylactic reactions
+Baby skincare>Skincare for babies
+Baby wrapping>Wrapping (swaddling) your baby safely – video
+Backyard safety>Safety: Backyards and playgrounds
+Baclofen>Intrathecal baclofen
+Baxters>Elastomeric infusion pumps (Baxters)
+BCG vaccine for TB|BCG_vaccine_for_TB/
+Bed sore prevention>Pressure injury prevention
+Bedwetting|Bedwetting/
+Before surgery>Preparing for surgery – teens and young people
+Behaviour>Understanding behaviour – school-age children
+Behaviour – teens>Understanding behaviour – teens and young people
+Behaviour – toddlers and young children>Understanding behaviour – toddlers and young children
+Bell's palsy>Facial palsy (Bell's palsy)
+Belly ache>Abdominal pain
+Beta thalassaemia|Beta_thalassaemia/
+Birth Marks>Port wine stains
+Bladder augmentation|Bladder_augmentation/
+Bleach baths>Skin infections – bleach baths
+Bleeding disorder>Idiopathic thrombocytopenic purpura (ITP)
+Blood nose>Nosebleeds
+Blood product transfusions|Blood_product_transfusions/
+Bone infection>Osteomyelitis
+Bone marrow aspirate|Bone_marrow_aspirate/
+Bone pain>Osteomyelitis
+Bottle feeding|Bottle_feeding/
+Bowel washout in hospital|Bowel_washout_in_hospital/
+Brachial plexus palsy or Erb's palsy|Brachial_plexus_palsy/
+Brain injury - Attention and concentration|Brain_injury_Attention_and_concentration/
+Brain injury - Bathing and Dressing|Brain_Injury_Bathing_and_Dressing/
+Brain injury - Bladder and bowel incontinence|Brain_injury_Bladder_and_bowel_incontinence/
+Brain injury - Cognitive fatigue|Brain_injury_Cognitive_fatigue/
+Brain injury - Dizziness|Brain_injury_Dizziness/
+Brain injury - Dysautonomia|Brain_injury_Dysautonomia/
+Brain injury - Dyspraxia|Brain_injury_Dyspraxia/
+Brain injury - Eyes and vision|Brain_injury_Eyes_and_vision/
+Brain injury - Fine motor skills|Brain_injury_Fine_motor_skills/
+Brain injury - Flexible thinking skills|Brain_injury_Flexible_thinking_skills/
+Brain injury - Gross motor skills|Brain_injury_Gross_Motor_Skills/
+Brain injury - How the brain works|Brain_injury_How_the_brain_works/
+Brain injury - Impulsivity|Brain_injury_Impulsivity/
+Brain injury - Inappropriate behaviour|Brain_injury_Inappropriate_behaviour/
+Brain injury - Living skills|Brain_Injury_Living_skills/
+Brain injury - Making and keeping friends|Brain_injury_Making_and_keeping_friends/
+Brain injury - Medication|Brain_injury_Medication/
+Brain injury - Memory and new learning|Brain_injury_Memory_and_new_learning/
+Brain injury - Monitoring and insight|Brain_injury_Monitoring_and_insight/
+Brain injury - Period management|Brain_Injury_Period_management/
+Brain injury - Physical activity|Brain_Injury_Physical_activity/
+Brain injury - Physical effects of Injury|Brain_injury_Physical_effects_of_Injury/
+Brain injury - Planning and organisation skills|Brain_injury_Planning_and_organisation_skills/
+Brain injury - Post Traumatic Amnesia PTA|Brain_injury_Post_Traumatic_Amnesia_PTA/
+Brain injury - Problem solving skills|Brain_injury_Problem_solving_skills/
+Brain injury - Reasoning and abstract thinking|Brain_injury_Reasoning_and_abstract_thinking/
+Brain injury - Seizures after an Acquired Brain Injury|Brain_Injury_Seizures_after_an_Acquired_Brain_Injury/
+Brain injury - Sexuality|Brain_Injury_Sexuality/
+Brain injury - Social skills|Brain_injury_Social_skills/
+Brain injury - Speed of information processing|Brain_injury_Speed_of_information_processing/
+Brain injury - Stages of recovery|Brain_injury_Stages_of_recovery/
+Brain injury - toileting|Brain_Injury_toiletting/
+Breast size>Unequal breast size
+Breastfeeding|Breastfeeding/
+Breastfeeding your baby in hospital|Breastfeeding_your_baby_in_hospital/
+Breath holding|Breath_holding/
+Breathing problems>Asthma
+Breathing tube>Tracheostomy
+Broken arm>Fracture care: arm
+Broken bone>Fractures (broken bones)
+Broken bone>Kirschner wires (K-wires)
+Broken elbow>Supracondylar elbow fracture (broken bone just above the elbow)
+Broken leg>Fracture care: leg
+Broken tooth>Mouth injuries and dislodged teeth
+Broken wrist>Fracture care: wrist
+Bronchiolitis|Bronchiolitis/
+Brushing teeth>Dental care
+Brushing teeth>Dental care – video
+Buccal midazolam>Midazolam for seizures
+Buckle fracture|Fracture_care_buckle_injury/
+Bulimia Nervosa>Eating disorders
+Bullying|Bullying/
+Burns>Split skin graft (SSG)
+Burns – medical treatment|Burns_medical_treatment/
+Burns – rehabilitation|Burns_rehabilitation/
+Burns and scalds – prevention and first aid|Burns_prevention_and_first_aid/
+Button batteries>Button battery safety
+Button battery safety|Safety_Button_batteries/
+Capsule endoscopy>Endoscopy – gastroscopy and capsule endoscopy
+Car seat safety|Safety_Child_car_seats/
+Cardiac telemetry monitoring|Cardiac_telemetry_monitoring/
+Catheter>Urinary catheters
+Celecoxib|Celecoxib/
+Cellulitis|Cellulitis/
+Cerebral Aneurysm|Cerebral_Aneurysm/
+Cerebral Arteriovenous Malformation AVM|Cerebral_Arteriovenous_Malformation_AVM/
+Cerebral palsy|Cerebral_palsy/
+Challenging behaviour – school-age children>Understanding behaviour – school-age children
+Challenging behaviour – teens>Understanding behaviour – teens and young people
+Challenging behaviour – toddlers and young children>Understanding behaviour – toddlers and young children
+Chest orthosis>Pectus carinatum (pigeon chest)
+Chickenpox|Chickenpox/
+Childhood Apraxia of Speech|Childhood_Apraxia_of_Speech/
+Chloral hydrate>Sedation for procedures
+Choking prevention>Safety: Choking, suffocation and strangulation prevention
+Chronic Fatigue Syndrome|Chronic_Fatigue_Syndrome/
+Circumcision discharge care>Day surgery: circumcision orchidopexy and hernia repair discharge care
+Cleft lip and cleft palate|Cleft_lip_and_cleft_palate/
+Cleft lip and or anterior palate repair dermabond|Cleft_lip_and_or_anterior_palate_repair_dermabond/
+Cleft lip and or anterior palate repair sutures|Cleft_lip_and_or_anterior_palate_repair_sutures/
+Cleft lip and palate – infant feeding|Cleft_lip_and_palate_infant_feeding/
+Cleft palate submucous cleft|Cleft_palate_submucous_cleft/
+Clonidine|Clonidine/
+Clubfoot>CTEV – boots and bar
+Cold>Viral illnesses
+Cold>Cough
+Colic>Crying and unsettled babies
+Collar bone injury>Fracture care: clavicle (collar bone)
+Colonic Manometry|Colonic_Manometry/
+Colonoscopy>Endoscopy – colonoscopy
+Coming to hospital>Your child's hospital stay
+Concussion>Head injuries
+Concussion>Head injury – return to school and sport
+Congenital dermal melanocytosis|Congenital_dermal_melanocytosis/
+Conjunctivitis|Conjunctivitis/
+Constipation|Constipation/
+Continuous positive airway pressure (CPAP)|Continuous_positive_airway_pressure_CPAP/
+Contraception and using protection|Contraception_and_using_protection/
+Coronavirus COVID-19|Coronavirus_COVID-19/
+Corticosteroid medicine|Corticosteroid_medicine/
+Cough|Cough/
+Coxsackie virus>Hand, foot and mouth disease
+CPAP>Continuous positive airway pressure (CPAP)
+Cradle cap|Cradle_cap/
+Craniofacial Surgery – Care for your child|Craniofacial_Surgery_–_Care_for_your_child/
+Craniofacial Surgery – Discharge Care|Craniofacial_Surgery_–_Discharge_Care/
+Crohn disease>Inflammatory bowel disease (IBD) – information for schools
+Crohn disease>Inflammatory bowel disease (IBD) – Crohn disease and ulcerative colitis
+Croup|Croup/
+Crutches|Crutches/
+Crying and unsettled babies|Crying_and_unsettled_babies/
+CT or MRI scan under general anaesthesia – discharge care|Day_surgery_CT_or_MRI_scan_discharge_care/
+CT scan|CT_scan/
+CTEV – boots and bar|CTEV_–_boots_and_bar/
+Cuts, grazes, and lacerations|Cuts,_grazes,_and_lacerations/
+CVAD: Peripherally Inserted Central Catheter PICC|CVAD__Peripherally_Inserted_Central_Catheter_PICC/
+CVAD: Port|CVAD__Port/
+CVAD: Tunnelled – Centrally Inserted Central Catheter T-CICC|CVAD__Tunnelled_–_Centrally_Inserted_Central_Catheter_T-CICC/
+CVAD: Tunnelled Cuffed - Centrally Inserted Central Catheter TC-CICC|CVAD__Tunnelled_Cuffed_-_Centrally_Inserted_Central_Catheter_TC-CICC/
+Day surgery>CT or MRI scan under general anaesthesia – discharge care
+Day surgery>Paediatric surgery - discharge care after day surgery
+Day surgery: Adenoidectomy – discharge care|Day_surgery_Adenoidectomy_discharge_care/
+Day surgery: circumcision orchidopexy and hernia repair discharge care|Day_surgery_Circumcision_Orchidopexy_and_Hernia_Repair_Discharge_Care/
+Day surgery: Dental surgery - discharge care|Day_surgery_Dental_surgery_discharge_care/
+Day surgery: Eye surgery - discharge care|Day_surgery_Eye_surgery_discharge_care/
+Day surgery: Laser surgery - discharge care|Day_surgery__Laser_surgery_-_discharge_care-62277016650/
+DDH>Denis Browne bar for DDH
+DDH>Developmental dysplasia of the hip (DDH) – video
+DDH>Developmental dysplasia of the hip (DDH)
+DDH>Pavlik Harness for DDH
+Deep brain stimulation|Deep_brain_stimulation/
+Definitions>Dictionary – words you hear in hospital
+Dehydration in babies and children|Dehydration_in_babies_and_children/
+Denis Browne bar for DDH|Denis_Browne_bar_for_DDH/
+Denis Browne bar for DDH – video|Denis_Browne_bar_for_DDH_video/
+Dental care|Dental_care/
+Dental care – video|Dental_care_video/
+Dental injury>Mouth injuries and dislodged teeth
+Dental procedures>Sedation (nitrous oxide) for dental procedures
+Dental surgery>Day surgery: Dental surgery - discharge care
+Developmental dysplasia of the hip (DDH)|Developmental_dysplasia_of_the_hip_DDH/
+Developmental dysplasia of the hip (DDH) – video|Developmental_dysplasia_of_the_hip_DDH_video/
+DEXA|DEXA/
+Diabetes|Diabetes_/
+Diaper dermatitis>Nappy rash
+Dictionary – words you hear in hospital|Dictionary_words_you_hear_in_hospital/
+Diet>Nutrition – teens and young people
+Discharge medications - after surgery|Discharge_medicines_RCH_Orthopaedics/
+Discussing distressing news events with children|Discussing_distressing_news_events_with_children/
+Disinformation>How to find health information you can trust
+Domestic violence>Family violence – effects on children's health
+Drowning prevention>Water safety
+Drug use>Alcohol and drug use in teens
+Duchenne muscular dystrophy (DMD)|Duchenne_muscular_dystrophy_DMD/
+Duchenne muscular dystrophy (DMD) – creatine monohydrate|DMD_creatine_monohydrate/
+Duchenne muscular dystrophy (DMD) – information for carriers|DMD_information_for_carriers/
+Dysarthria|Dysarthria/
+Dysmenorrhoea>Period pain (dysmenorrhoea)
+Dyspraxia>Brain injury - Dyspraxia
+Dystonia|Brain_injury_Dystonia/
+Ear drops>How to use ear drops, nasal sprays and sinus rinses
+Ear infection (middle ear)>Middle ear infection (otitis media)
+Ear infection (outer ear)>Outer ear infection (otitis externa)
+Eating disorders|Eating_disorders/
+E-cigarettes>Vaping and e-cigarettes
+Eczema (atopic dermatitis)|Eczema_(atopic_dermatitis)/
+Education support for students with health conditions|Chronic_illness_and_school/
+Elastomeric infusion pumps (Baxters)|Elastomeric_infusion_pumps_(Baxters)/
+Elbow injury>Supracondylar elbow fracture (broken bone just above the elbow)
+Electroencephalography (EEG)|Electroencephalography_EEG/
+Emergence delirium|Emergence_delirium/
+Endoscopy – colonoscopy|Endoscopy_colonoscopy/
+Endoscopy – gastroscopy and capsule endoscopy|Endoscopy_gastroscopy_and_capsule_endoscopy/
+Epidermolysis bullosa|Epidermolysis_bullosa/
+Epilepsy>Electroencephalography (EEG)
+Epilepsy|Epilepsy/
+EpiPen>Allergic and anaphylactic reactions
+Erb's palsy>Brachial plexus palsy or Erb's palsy
+E-scooter and e-bike safety|E-scooter_and_e-bike_safety/
+Exercise and activity – teens and young people|Exercise_and_activity_–_teens_and_young_people/
+External angular dermoid|External_angular_dermoid/
+External ventricular drains|External_ventricular_drains/
+Eye infection>Conjunctivitis
+Eye surgery>Day surgery: Eye surgery - discharge care
+Facial palsy (Bell's palsy)|Facial_palsy_Bells_palsy/
+Fall safety in hospital>Preventing falls in hospital
+Falls prevention>Safety: Preventing falls
+Familial hypercholesterolaemia|Familial_hypercholesterolaemia/
+Family violence – effects on children's health|Family_violence/
+Fasting>Fasting for surgery
+Fasting for surgery|Preparing_your_child_for_surgery_fasting/
+Febrile seizures|Febrile_seizures/
+Feeding your baby – bottle>Bottle feeding
+Fever in children|Fever_in_children/
+Fifth disease>Slapped cheek (fifth disease)
+First aid – babies, children and teens|first_aid/
+Flecainide|Flecainide/
+Flu (influenza)|Influenza_the_flu/
+Flu (influenza) vaccine|Flu_(influenza)_vaccine/
+Fluoroscopy|Fluoroscopy/
+Food>Nutrition – teens and young people
+Food allergies|Food_allergies/
+Food poisoning>Gastroenteritis (gastro)
+Foot surgery|Foot_surgery/
+Foreign bodies (ingested)>Swallowed objects
+Foreskin care>Penis and foreskin care
+Fracture>Kirschner wires (K-wires)
+Fracture care: arm|Fracture_care_arm/
+Fracture care: clavicle (collar bone)|Fracture_care_clavicle_collar_bone/
+Fracture care: leg|Fracture_care_leg/
+Fracture care: neck injury>Hard collar (Aspen collar)
+Fracture care: plaster cast>Plaster cast care
+Fracture care: wrist|Fracture_care_wrist/
+Fractures (broken bones)|Fractures_broken_bones/
+Furniture tip-over prevention>Safety: Furniture tip-over prevention
+G6PD deficiency|G6PD_deficiency/
+Gambling - teens and young people|/kidsinfo/Gambling_-_teens_and_young_people/
+Gastroenteritis (gastro)|Gastroenteritis_gastro/
+Gastroscopy>Endoscopy – gastroscopy and capsule endoscopy
+Gastrostomy tube|Gastrostomy_tube/
+Gender diverse children and youth|Gender_diverse_children_and_youth/
+Gender identity and sexuality – teens and young people|Gender_identity_and_sexuality_–_teens_and_young_people/
+General anaesthesia (GA)>Preparing your child for surgery – general anaesthesia
+General surgery - discharge care>Paediatric surgery - discharge care after day surgery
+Generic instructions (Plastic and Maxillofacial Surgery)|Generic_instructions_(Plastic_and_Maxillofacial_Surgery)/
+Gilbert's syndrome|Gilberts_syndrome/
+Giving medicines>How to give your child medicine
+Giving medicines>How to use ear drops, nasal sprays and sinus rinses
+Glue and stitches care|Glue_and_stitches_care/
+Glue ear|Glue_ear/
+Golden staph>Staph (Staphylococcus) infections
+GOR>Reflux (GOR) and GORD
+GPs – choosing and visiting a family doctor|GPs_choosing_and_visiting_a_family_doctor/
+Grazes>Cuts, grazes, and lacerations
+Grommets tubes|Grommets_tubes/
+Gross motor skills>Brain injury - Gross motor skills
+Haemangiomas of infancy (strawberry naevus)|Haemangiomas_of_infancy/
+Haemangiomas treatment>Treatment for haemangiomas with beta blockers
+Haemophilia|Haemophilia/
+Haemophilia information for schools|Haemophilia_information_for_schools/
+Haemorrhagic stroke|Haemorrhagic_stroke/
+Hand fracture|Hand_fracture/
+Hand or limb surgery|Hand_or_limb_surgery/
+Hand washing>Stopping the spread of germs
+Hand, foot and mouth disease|Hand_foot_and_mouth_disease/
+Hard collar (Aspen collar)|Hard_collar_Aspen_collar/
+Hay fever|Hay_fever/
+Hazardous medicines|Hazardous_medicines/
+Head injuries|Head_injury/
+Head injury – return to school and sport|Head_injury_return_to_school_and_sport/
+Head lice and nits|Head_lice_and_nits/
+Headaches|Headaches/
+Health care privacy – teens and young people|Health_care_privacy_–_teens_and_young_people/
+Health conditions and school>Education support for students with health conditions
+Health information>How to find health information you can trust
+Health system>Navigating the Australian health system
+Heart problems in children|Heart_problems_in_children/
+Heavy periods – teens and young people|Heavy_periods_–_teens_and_young_people/
+Henoch-Schönlein purpura (HSP)|Henoch_Schonlein_Purpura_HSP/
+Hepatitis>Autoimmune hepatitis (AIH)
+Hernia>Inguinal hernia
+Herpes simplex gingivostomatitis|Herpes_simplex_gingivostomatitis/
+Hip displacement>Developmental dysplasia of the hip (DDH)
+Hip pain>Transient synovitis (irritable hip)
+Hip spica plaster|Hip_spica_plaster/
+Hives (urticaria)|Hives_(urticaria)/
+Home safety>Safety: Around the home
+Hospital>Transfer from the Intensive Care Unit to the ward
+How to find health information you can trust|How_to_find_health_information_you_can_trust/
+How to give your child medicine|How_to_give_your_child_medicine/
+How to use ear drops, nasal sprays and sinus rinses|How_to_use_ear_drops,_nasal_sprays_and_sinus_rinses/
+Hygiene>Stopping the spread of germs
+Hypospadias|Hypospadias/
+Ichthyosis|Ichthyosis/
+ICU>Transfer from the Intensive Care Unit to the ward
+Idiopathic thrombocytopenic purpura (ITP)|Idiopathic_thrombocytopenic_purpura_ITP/
+Impetigo (school sores)|Impetigo_school_sores/
+Impulsivity>Brain injury - Impulsivity
+Inappropriate behaviour>Brain injury - Inappropriate behaviour
+Indwelling urinary catheter>Urinary catheters
+Infection – hand|/plastic/parent_information/Infection_Hand/
+Infection – non-hand|/plastic/parent_information/Infection_Non_Hand/
+Infection prevention>Stopping the spread of germs
+Inflammatory bowel disease (IBD) – Crohn disease and ulcerative colitis|Inflammatory_bowel_disease/
+Inflammatory bowel disease (IBD) – information for schools|Inflammatory_bowel_disease_information_for_schools/
+Influenza (flu)>Flu (influenza)
+Influenza (flu) vaccine>Flu (influenza) vaccine
+Information processing after brain injury>Brain injury - Speed of information processing
+Infusion pump>Elastomeric infusion pumps (Baxters)
+Inguinal hernia|Inguinal_hernia/
+Injuries - liver & spleen>Liver and spleen injuries
+Injury care: shoulder dislocation|Injury_care__shoulder_dislocation/
+Insect bites and stings|Insect_bites_and_stings/
+Insect repellents|Insect_repellents_guidelines_for_safe_use/
+Interacting with your baby|Interacting_with_your_baby/
+Intranasal midazolam>Midazolam for seizures
+Intrathecal baclofen|Intrathecal_baclofen/
+Intravenous immunoglobulin (IVIg) infusion|Intravenous_immunoglobulin_IVIg_infusion/
+Iron infusions|Iron_infusions/
+Irritable hip>Transient synovitis (irritable hip)
+Isotretinoin|Isotretinoin/
+IUD>Mirena Intrauterine Device (IUD) insertion
+Jaw distraction surgery (mandibular distraction)|Jaw_distraction_surgery/
+Kabuki syndrome|Kabuki_syndrome/
+Kallmann syndrome|Kallmann_syndrome/
+Kawasaki disease|Kawasaki_disease/
+Keloid scar injection|Keloid_scar_injection/
+Ketamine>Sedation for procedures
+Kirschner wires (K-wires)|Kirschner_wires/
+Labial fusion|Labial_fusion/
+Laceration – limb|/plastic/parent_information/Laceration_Limb/
+Laceration – lip|/plastic/parent_information/Laceration_Lip/
+Laceration – nail bed|/plastic/parent_information/Laceration_Nail_Bed/
+Laceration – non-limb|Laceration_–_non-limb/
+Lacerations>Cuts, grazes, and lacerations
+Lactose intolerance|Lactose_intolerance/
+Language disorders - aphasia|Language_disorders_-_aphasia/
+Laser treatment for birthmarks|Laser_treatment_for_birthmarks/
+Leg injury>Fracture care: leg
+Lice>Head lice and nits
+Lichen sclerosus|Lichen_sclerosus/
+Liver and spleen injuries|Liver_and_spleen_injuries/
+Liver biopsy|Liver_biopsy/
+Liver injuries>Liver and spleen injuries
+Living skills>Brain injury - Living skills
+Low muscle tone|Low_muscle_tone/
+Low vitamin D>Vitamin D
+Lumbar puncture|Lumbar_puncture/
+Mandibular distraction>Jaw distraction surgery (mandibular distraction)
+Mastocytosis|Mastocytosis/
+Measles|Measles/
+Medical words and terminology>Dictionary – words you hear in hospital
+Medically unexplained symptoms>Somatising and medically unexplained symptoms
+Medicines>Celecoxib
+Medicines>Intrathecal baclofen
+Medicines>Oxycodone
+Medicines>Discharge medications - after surgery
+Medicines>Pain-relief medicine for children – paracetamol and ibuprofen
+Medicines>Flecainide
+Medicines for children>How to give your child medicine
+Medicines for children and medicine reactions|Medicines_for_children_and_medicine_reactions/
+Meningitis|Meningitis/
+Meningococcal infection|Meningococcal_infection/
+Mental health – babies and children|Mentalhealthinfantsandchildren/
+Mental health – teens and young people|Mentalhealthadolescents/
+Mental health support – teens and young people|Mental_health_support_–_teens_and_young_people/
+Mesenteric adenitis|Mesenteric_adenitis/
+Midazolam>Sedation for procedures
+Midazolam for seizures|Midazolam_for_seizures/
+Middle ear infection (otitis media)|Middle_ear_infection_(otitis_media)/
+Midline|Midline/
+Migraine|Migraine/
+Mirena Intrauterine Device (IUD) insertion|Mirena_Intrauterine_Device_(IUD)_insertion/
+Misinformation>How to find health information you can trust
+Misshapen head>Plagiocephaly and brachycephaly - misshapen head
+Molluscum|Molluscum/
+Motor skills>Brain injury - Gross motor skills
+Motor stereotypies|Motor_stereotypies/
+Mouth injuries and dislodged teeth|Mouth_injuries_and_dislodged_teeth/
+MR PET|MR_PET/
+MRI>CT or MRI scan under general anaesthesia – discharge care
+MRI scan|MRI_scan/
+MRSA>Staph (Staphylococcus) infections
+Muscular Dystrophy>Duchenne muscular dystrophy (DMD)
+Nappy rash|Nappy_rash/
+Nasal speech|Nasal_speech/
+Nasal sprays>How to use ear drops, nasal sprays and sinus rinses
+Nasogastric tubes|Nasogastric_tubes/
+Navigating the Australian health system|Navigating_the_Australian_health_system/
+Neck injury>Hard collar (Aspen collar)
+Neurofibromatosis type 1 (NF1)|Neurofibromatosis/
+Neurosurgical wound care|Neurosurgical_wound_care/
+Newborn interaction>Interacting with your baby
+Nicotine|Nicotine/
+Nicotine>Vaping and e-cigarettes
+Night terrors (night-time wakings)|Night_Terrors_night_time_wakings/
+Nitrous oxide gas>Sedation (nitrous oxide) for dental procedures
+Nitrous oxide gas>Sedation for procedures
+Nits>Head lice and nits
+Nosebleeds|Nosebleeds/
+Nuclear medicine|Nuclear_medicine/
+Nutrition – babies and toddlers|Nutrition_babies_toddlers/
+Nutrition – school-age children|Nutrition_older_children/
+Nutrition – teens and young people|Nutrition_–_teens_and_young_people/
+Obstetric brachial plexus palsy>Brachial plexus palsy or Erb's palsy
+Obstructive sleep apnoea (OSA)|Obstructive_sleep_apnoea_OSA/
+Occupational therapy fact sheets|Occupational_therapy_factsheets/
+Oncology Fast Track clinic|OFT_clinic/
+Operating Room>RCH operation and recovery room
+Oral contraceptives – skipping periods>Skipping periods with the oral contraceptive pill
+Organ donation|Organ_donation/
+Orthopaedics>Removal of metalware
+Osteomyelitis|Osteomyelitis/
+OT>Occupational therapy fact sheets
+Otitis media>Middle ear infection (otitis media)
+Otoplasty – dermabond|/plastic/parent_information/Otoplasty_Dermabond/
+Otoplasty – head bandage|/plastic/parent_information/Otoplasty_Head_Bandage/
+Outer ear infection (otitis externa)|Outer_ear_infection_(otitis_externa)/
+Oxycodone|Oxycodone/
+Paediatric surgery - discharge care after day surgery|Day_surgery_General_surgery_discharge_care/
+Pain-relief medicine for children – paracetamol and ibuprofen|Pain_relief_for_children/
+Palliative care|Palliative_care/
+Palliative care – morphine|Palliative_care_morphine/
+Pavlik Harness for DDH|Pavlik_Harness_for_DDH/
+Pectus carinatum (pigeon chest)|Pectus_carinatum/
+Pee testing>Urine tests
+Penis and foreskin care|Penis_and_foreskin_care/
+Period management>Brain injury - Period management
+Period pain (dysmenorrhoea)|Period_pain_(dysmenorrhoea)/
+Periods|Periods/
+Periods – skipping when taking the Pill>Skipping periods with the oral contraceptive pill
+Pharyngoplasty|Pharyngoplasty/
+Physical activity>Brain injury - Physical activity
+PICU>Transfer from the Intensive Care Unit to the ward
+Pierre Robin sequence (PRS)|Pierre_Robin_sequence_PRS/
+Plagiocephaly and brachycephaly - misshapen head|Plagiocephaly_and_brachycephaly_-_misshapen_head/
+Plaster cast care|Plaster_cast_care/
+Play|Play/
+Pneumonia|Pneumonia/
+Poisoning prevention>Safety: Poisoning prevention
+Port wine stains|Port_wine_stains/
+Portable infusion pump>Elastomeric infusion pumps (Baxters)
+Preparing for surgery – teens and young people|Preparing_for_surgery_–_teens_and_young_people/
+Preparing your child for hospital>Your child's hospital stay
+Preparing your child for surgery – general anaesthesia|Preparing_your_child_for_surgery_general_anaesthesia/
+Pressure injury prevention|Pressure_injury_prevention/
+Preventing falls in hospital|Preventing_falls_in_hospital/
+Procedures>Reducing your child's discomfort during procedures
+Ptosis (drooping eyelid)|Ptosis_drooping_eyelid/
+Pulled elbow|Pulled_elbow/
+Pyloric stenosis|Pyloric_stenosis/
+Quad bike safety>Safety: Quad bikes
+Radiation and pregnancy|Radiation_and_pregnancy/
+Rash>Nappy rash
+Rashes|Rashes/
+RCH operation and recovery room|RCH_operation_and_recovery_room/
+Reaction to medicine>Medicines for children and medicine reactions
+Recovery Room>RCH operation and recovery room
+Red eyes>Conjunctivitis
+Reducing your child's discomfort during procedures|Reducing_your_childs_discomfort_during_procedures/
+Reflux (GOR) and GORD|Reflux_GOR_and_GORD/
+Removal of metalware|Removal_of_metalware/
+Respiratory Infection>Cough
+Respiratory syncytial virus (RSV)|Respiratory_syncytial_virus_RSV/
+Rhinoplasty|Rhinoplasty/
+Rickets|Rickets/
+Ride-on lawn mowers>Safety: Quad bikes
+Ringworm|Ringworm/
+Rituximab for autoimmune conditions|Rituximab_for_autoimmune_conditions/
+Roseola infantum|Roseola_infantum/
+Safety: Around the home|Safety_Around_the_home/
+Safety: Backyards and playgrounds|Safety_Backyards_and_playgrounds/
+Safety: Burns prevention>Burns and scalds – prevention and first aid
+Safety: Choking, suffocation and strangulation prevention|Safety_Choking_suffocation_strangulation/
+Safety: Furniture tip-over prevention|Safety_Furniture_tip_over_prevention/
+Safety: Poisoning prevention|Safety_Poisoning_prevention/
+Safety: Preventing falls|Safety_Preventing_falls/
+Safety: Quad bikes|Safety_Quad_bikes/
+Scabies|Scabies/
+Scar revision|Scar_revision/
+School>Education support for students with health conditions
+School sores>Impetigo (school sores)
+Screen time and social media – teens and young people|Screen_time_and_social_media_–_teens_and_young_people/
+Sedation (nitrous oxide) for dental procedures|Sedation_nitrous_oxide_for_dental_procedures/
+Sedation for procedures|Sedation_for_procedures/
+Seizure>Electroencephalography (EEG)
+Seizures>Midazolam for seizures
+Seizures>Epilepsy
+Seizures – safety issues and how to help|Seizures_safety_issues_and_how_to_help/
+Seizures after an Acquired Brain Injury>Brain injury - Seizures after an Acquired Brain Injury
+Sepsis|Sepsis/
+Septic arthritis|Septic_arthritis/
+Sexuality>Gender identity and sexuality – teens and young people
+Sexually transmitted infections (STIs) in teens|Sexually_transmitted_infections_(STIs)_in_teens/
+Sinus rinses>How to use ear drops, nasal sprays and sinus rinses
+Skating and scooter safety>Safety: Backyards and playgrounds
+Skin>Eczema (atopic dermatitis)
+Skin>Epidermolysis bullosa
+Skin graft – split thickness|/plastic/parent_information/Skin_Graft_Split_Thickness/
+Skin Infection>Nappy rash
+Skin Infection>Staph (Staphylococcus) infections
+Skin Infection>Cellulitis
+Skin infections – bleach baths|Skin_infections_bleach_baths/
+Skin laser therapy>Laser treatment for birthmarks
+Skincare for babies|Skincare_for_babies/
+Skipping periods with the oral contraceptive pill|Oral_contraceptives_skipping_periods_when_taking_the_Pill/
+Slapped cheek (fifth disease)|Slapped_cheek_fifth_disease/
+Sleep problems – babies and toddlers|Sleep_problems_babies_and_toddlers/
+Sleep problems – children and teens|Sleep_problems_children_and_teens/
+Sleepwalking|Sleepwalking/
+Slipped upper femoral epiphysis (SUFE)|Slipped_upper_femoral_epiphysis_SUFE/
+Smoking>Nicotine
+Snoring>Obstructive sleep apnoea (OSA)
+Snoring>Continuous positive airway pressure (CPAP)
+Somatic symptom and related disorders (SSRDs)|Somatic_symptom_and_related_disorders_(SSRDs)/
+Somatising and medically unexplained symptoms|Somatising_and_medically_unexplained_symptoms/
+Sore throat>Tonsillitis
+Speech>Brain injury - Dyspraxia
+Speech problems – articulation and phonological disorders|Articulation_and_phonological_disorders/
+Spinal anaesthesia for baby hernias|Spinal_anaesthesia_for_baby_hernias/
+Spleen injuries>Liver and spleen injuries
+Split skin graft (SSG)|Split_skin_graft/
+Sports. Physical activity>Exercise and activity – teens and young people
+Staph (Staphylococcus) infections|Staph_(Staphylococcus)_infections/
+Stomach ache>Abdominal pain
+Stopping the spread of germs|Stopping_the_spread_of_germs/
+Strangulation prevention>Safety: Choking, suffocation and strangulation prevention
+Sucrose solution>Reducing your child's discomfort during procedures
+SUFE>Slipped upper femoral epiphysis (SUFE)
+Suffocation prevention>Safety: Choking, suffocation and strangulation prevention
+Sun safety|Sun_safety/
+Supracondylar elbow fracture (broken bone just above the elbow)|Fracture_care_supracondylar_elbow/
+Surgery>Preparing for surgery – teens and young people
+Surgery>Paediatric surgery - discharge care after day surgery
+Surgery – fasting>Fasting for surgery
+Surgery – general anaesthesia>Preparing your child for surgery – general anaesthesia
+Surgery: Adenoidectomy - discharge care>Day surgery: Adenoidectomy – discharge care
+Surgical pins>Kirschner wires (K-wires)
+Suture line care|Suture_line_care/
+Swallowed objects|Swallowed_ingested_foreign_bodies/
+Swimmer's ear>Outer ear infection (otitis externa)
+Taking risks - teens and young people|Taking_risks_-_teens_and_young_people/
+Teeth>Mouth injuries and dislodged teeth
+Teeth>Dental care
+Teeth>Dental care – video
+Tendon injury – forearm or hand|/plastic/parent_information/Tendon_Injury_Forearm_or_Hand/
+Tendon transfer|Tendon_transfer/
+Testes>Undescended testes
+Tetanus prone wounds|Tetanus_prone_wounds/
+Thalassaemia>Beta thalassaemia
+The flu (Influenza)>Flu (influenza)
+Thinking skills>Brain injury - Flexible thinking skills
+Threadworms>Worms (threadworms)
+Thunderstorm asthma|Thunderstorm_asthma/
+Thyroiditis|Thyroiditis/
+Tics|Tics/
+Tissue donation>Organ donation
+Tobacco>Nicotine
+Toddler's fracture|Toddlers_fracture/
+Toileting after a brain injury>Brain injury - toileting
+Tongue tie|Tongue_tie/
+Tonsillectomy and adenoidectomy (T&A)|Tonsillectomy_and_adenoidectomy/
+Tonsillectomy and adenoidectomy (T&A) – discharge care|Tonsillectomy_and_adenoidectomy_discharge_care/
+Tonsillitis|Tonsillitis/
+Tooth decay>Dental care – video
+Tooth decay>Dental care
+Toy safety|Toy_Safety_for_Children/
+Tracheostomy|Tracheostomy/
+Trampoline safety>Safety: Backyards and playgrounds
+Transfer from the Intensive Care Unit to the ward|Transfer_from_the_Intensive_Care_Unit_to_the_ward/
+Transfusions>Blood product transfusions
+Transient synovitis (irritable hip)|Transient_synovitis/
+Transplant>Organ donation
+Trauma - generic (Plastic and Maxillofacial Surgery)|Trauma_-_generic_(Plastic_and_Maxillofacial_Surgery)/
+Trauma in children and young people>Understanding trauma in children and young people
+Treatment for haemangiomas with beta blockers|Treatment_for_haemangiomas_with_beta_blockers/
+Trigger finger|Trigger_finger/
+Trusted health information>How to find health information you can trust
+Tuberculosis (TB)|Tuberculosis_TB/
+Tummy ache>Abdominal pain
+Tummy time for your baby|Tummy_time_for_your_baby/
+Ulcerative colitis>Inflammatory bowel disease (IBD) – information for schools
+Ulcerative colitis>Inflammatory bowel disease (IBD) – Crohn disease and ulcerative colitis
+Ultrasound|Ultrasound/
+Understanding behaviour – school-age children|Challenging_behaviour_school_aged_children/
+Understanding behaviour – teens and young people|Challenging_behaviour_teenagers/
+Understanding behaviour – toddlers and young children|Challenging_behaviour_toddlers_and_young_children/
+Understanding trauma in children and young people|Understanding_trauma_in_children_and_young_people/
+Undescended testes|Undescended_testes/
+Unequal breast size|Unequal_breast_size/
+Unsettled babies>Crying and unsettled babies
+Upper respiratory tract infection (URTI)>Cough
+Urinary catheters|Urinary_catheters/
+Urinary tract infection (UTI)|Urinary_tract_infection_UTI/
+Urine tests|Urine_tests/
+Urticaria pigmentosa>Mastocytosis
+Vaccination and needle phobia|Vaccination_and_needle_phobia/
+Vagina>Labial fusion
+Vaping and e-cigarettes|Vaping_and_e-cigarettes/
+Varicella>Chickenpox
+Violence>Family violence – effects on children's health
+Viral illnesses|Viral_illnesses/
+Vision>Brain injury - Eyes and vision
+Vitamin D|Vitamin_D/
+Vitamin D deficiency>Rickets
+Voice disorders|Voice_disorders/
+Voice Laryngology clinic|Voice_Laryngology_clinic/
+Vulval skin care for children|Vulval_skin_care_for_children/
+Vulval skin care for teenagers|Vulval_skin_care_for_teenagers/
+Vulvovaginitis|Vulvovaginitis/
+Warts|Warts/
+Water safety|Safety_In_and_around_water/
+Wee testing>Urine tests
+Whooping cough|Whooping_cough/
+Word-finding difficulties|Wordfinding_difficulties/
+Worms (threadworms)|Worms/
+Wound care|Wound_care/
+Wrapping (swaddling) your baby safely – video|Wrapping_your_baby_safely/
+Wrist injury>Buckle fracture
+Wrist injury>Fracture care: wrist
+X-ray|X-ray/
+Your child's hospital stay|Your_childs_hospital_stay/
+# ED search keywords (searchable, not RCH cross-references): ~keyword>Target
+~wheeze viral wheeze>Asthma
+~wheeze>Bronchiolitis
+~puffer salbutamol ventolin inhaler>Asthma spacers
+~prednisolone steroids dexamethasone>Corticosteroid medicine
+~dexamethasone barky cough stridor>Croup
+~vomiting diarrhoea d&v gastro>Gastroenteritis (gastro)
+~vomiting dehydrated ors oral rehydration>Dehydration in babies and children
+~temperature febrile temp>Fever in children
+~febrile convulsion fit>Febrile seizures
+~fit convulsion>Seizures – safety issues and how to help
+~paracetamol ibuprofen panadol nurofen analgesia painkiller>Pain-relief medicine for children – paracetamol and ibuprofen
+~stitches sutures glue steri-strips wound>Glue and stitches care
+~cut wound laceration>Cuts, grazes, and lacerations
+~cast backslab plaster>Plaster cast care
+~sprain>Ankle sprains
+~nursemaid elbow>Pulled elbow
+~bump on head head knock concussion>Head injuries
+~ear ache earache aom>Middle ear infection (otitis media)
+~uti wee infection>Urinary tract infection (UTI)
+~hfmd>Hand, foot and mouth disease
+~pink eye sticky eye>Conjunctivitis
+~nosebleed epistaxis>Nosebleeds
+~bites stings bee>Insect bites and stings
+~allergy hives>Hives (urticaria)
+~swallowed button battery>Button battery safety
+~swallowed coin foreign body>Swallowed objects
+~poisoning ingestion>Safety: Poisoning prevention
+~reflux vomiting baby>Reflux (GOR) and GORD
+~unsettled crying baby colic>Crying and unsettled babies
+~limp irritable hip>Transient synovitis (irritable hip)
+~antibiotics amoxicillin>Antibiotics
+~ng tube nasogastric>Nasogastric tubes
+~sore throat strep>Tonsillitis
+~whooping pertussis>Whooping cough
+~rsv>Respiratory syncytial virus (RSV)
+~cellulitis skin infection>Cellulitis
+~abscess boil>Staph (Staphylococcus) infections
+~tummy pain>Abdominal pain
+~constipated poo>Constipation
+~burn scald>Burns and scalds – prevention and first aid
+~ct head>CT scan
+~xray x ray>X-ray
+~viral illness virus>Viral illnesses

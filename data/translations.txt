@@ -1,0 +1,309 @@
+# lang|English sheet title (exactly as in sheets.txt)|URL|optional note shown in the QR view
+# Language codes are listed in tools/languages.txt. Lines added by the monthly check are marked with a date comment.
+ar|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Asthma_(Arabic)_–_الربو/
+ar|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Asthma_–_use_of_spacers_(Arabic)_–_الربو_–_استخدام_الأجهزة_الموصلة/
+ar|Asthma – videos|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Asthma_videos_(Arabic)_–_فيديوهات_الربو/
+ar|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Car_seat_safety_(Arabic)_–_سلامة_مقعد_السيارة/?LangType=3081/
+ar|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Challenging_behaviour_–_toddlers_and_young_children_(Arabic)_–_السلوك_الصعب_-_الأطفال_حديثو_المشي_والأطفال_الصغار/
+ar|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Constipation_(Arabic)_–_الإمساك/
+ar|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Croup_(Arabic)_–_الخُناق/
+ar|Dehydration in babies and children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Dehydration_in_babies_and_children_(Arabic)_–_الجفاف_عند_الرضّع_والأطفال/
+ar|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Fever_in_children_(Arabic)_–_الحمى_عند_الأطفال/
+ar|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Gambling_(Arabic)_%E2%80%93_%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%85%D8%B1%D8%A9_%E2%80%93_%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%88%D9%86_%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8/
+ar|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Gastroenteritis_(Arabic)_–_التهاب_المعدة_والأمعاء_(عدوى_الجهاز_الهضمي)/
+ar|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Hand,_foot_and_mouth_disease_(Arabic)_–_مرض_اليد_والقدم_والفم/
+ar|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Head_injury_–_general_advice_(Arabic)_–_إصابة_الرأس_–_نصائح_عامة/
+ar|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Head_injury_–_return_to_school_and_sport_(Arabic)_–_إصابة_الرأس_–_العودة_إلى_المدرسة_والرياضة/
+ar|Measles|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Measles_(Arabic)_–_الحصبة/?LangType=3081/
+ar|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Migraine_(Arabic)__-_%d8%a7%d9%84%d8%b5%d8%af%d8%a7%d8%b9_%d8%a7%d9%84%d9%86%d8%b5%d9%81%d9%8a/
+ar|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Pain-relief_medicines_for_children_–_paracetamol_and_ibuprofen_(Arabic)_–_أدوية_مسكنات_الألم_للأطفال_-_الباراسيتامول_والإيبوبروفين/
+ar|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Rashes_(Arabic)_–_الطفح_الجلدي/
+ar|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Respiratory_syncytial_virus_(Arabic)_–_الفيروس_المخلوي_التنفسي/
+ar|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Taking_risks_–_teens_and_young_people_(Arabic)_–_المخاطرة_-_المراهقون_والشباب/
+ar|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Thunderstorm_asthma_(Arabic)_–_الربو_المصاحب_للعواصف_الرعدية/
+ar|Tonsillectomy and adenoidectomy (T&A) – discharge care|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/T_A_(Arabic)_–_الرعاية_بعد_العملية/
+ar|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Viral_illnesses_(Arabic)_–_الأمراض_الفيروسية/
+ar|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/Water_safety_(Arabic)_–_السلامة_حول_المياه/
+ar|Asthma|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-asthma.pdf
+ar|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-bronchiolitis.pdf
+ar|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-burns-prevention.pdf
+ar|Car seat safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-car-seat-safety.pdf
+ar|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-choking-prevention.pdf
+ar|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-conjunctivitis.pdf
+ar|Constipation|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-constipation.pdf
+ar|Croup|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-croup.pdf
+ar|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-eczema.pdf
+ar|Safety: Preventing falls|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-falls-prevention.pdf
+ar|Fever in children|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-fever-in-children.pdf
+ar|Gastroenteritis (gastro)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-gastroenteritis.pdf
+ar|Safety: Around the home|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-home-safety.pdf
+ar|Safety: Backyards and playgrounds|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-outdoor-safety.pdf
+ar|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-pain-relief-for-children.pdf
+ar|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-penis-and-foreskin-care.pdf
+ar|Safety: Poisoning prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-poisoning-prevention.pdf
+ar|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-vulvovaginitis.pdf
+ar|Water safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/arabic-water-safety.pdf
+vi|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Asthma_(Vietnamese)_–_Hen_suyễn/
+vi|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Asthma_–_use_of_spacers_(Vietnamese)_–_Hen_suyễn_–_sử_dụng_bình_đệm/
+vi|Asthma – videos|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Asthma_videos_(Vietnamese)_–_Video_về_bệnh_hen_suyễn/
+vi|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-bronchiolitis.pdf
+vi|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-burns-prevention.pdf
+vi|Car seat safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-car-seat-safety.pdf
+vi|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Challenging_behaviour_–_toddlers_and_young_children_(Vietnamese)_–_Hành_vi_ngỗ_ngược_–_trẻ_mới_biết_đi_và_trẻ_nhỏ/
+vi|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-choking-prevention.pdf
+vi|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-conjunctivitis.pdf
+vi|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Constipation_(Vietnamese)_–_Táo_bón/
+vi|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Croup_(Vietnamese)_–_Viêm_thanh_khí_phế_quản/
+vi|Dehydration in babies and children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Dehydration_in_babies_and_children_(Vietnamese)_–_Mất_nước_ở_trẻ_sơ_sinh_và_trẻ_em/
+vi|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-eczema.pdf
+vi|Safety: Preventing falls|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-falls-prevention.pdf
+vi|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Fever_in_children_(Vietnamese)_–_Sốt_ở_trẻ_em/
+vi|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Gambling_(Vietnamese)_–_Cờ_bạc_–_thanh_thiếu_niên/
+vi|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Gastroenteritis_(Vietnamese)_–_Viêm_dạ_dày_ruột/
+vi|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Hand,_foot_and_mouth_disease_(Vietnamese)_–_Bệnh_tay_chân_miệng/
+vi|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Head_injury_–_general_advice_(Vietnamese)_–_Chấn_thương_đầu_–_lời_khuyên_chung/
+vi|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Head_injury_–_return_to_school_and_sport_(Vietnamese)_–_Chấn_thương_đầu_-_trở_lại_trường_học_và_thể_thao/
+vi|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Migraine_(Vietnamese)_-_%c4%90au_n%e1%bb%ada_%c4%91%e1%ba%a7u/
+vi|Pain-relief medicine for children – paracetamol and ibuprofen|https://webedit.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Pain-relief_medicines_for_children_%E2%80%93_paracetamol_and_ibuprofen_(Vietnamese)_%E2%80%93_Thu%E1%BB%91c_gi%E1%BA%A3m_%C4%91au_cho_tr%E1%BA%BB_em_%E2%80%93_paracetamol_v%C3%A0_ibuprofen/
+vi|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-penis-and-foreskin-care.pdf
+vi|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Rashes_(Vietnamese)_–_Phát_ban/
+vi|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Respiratory_syncytial_virus_(Vietnamese)_–_Vi-rút_hợp_bào_hô_hấp/
+vi|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Taking_risks_–_teens_and_young_people_(Vietnamese)_–_Chấp_nhận_rủi_ro_-_thanh_thiếu_niên/
+vi|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Thunderstorm_asthma_(Vietnamese)_–_Hen_suyễn_do_giông_bã/?LangType=3081
+vi|Tonsillectomy and adenoidectomy (T&A) – discharge care|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/T_A_(Vietnamese)_T_A_–_chăm_sóc_sau_khi_xuất_viện/
+vi|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Viral_illnesses_(Vietnamese)_–_Bệnh_do_nhiễm_siêu_vi/
+vi|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/vietnamese-vulvovaginitis.pdf
+vi|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Water_safety_(Vietnamese)_–_An_toàn_trong_môi_trường_nước/
+my|Asthma|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-asthma.pdf
+my|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-bronchiolitis.pdf
+my|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-burns-prevention.pdf
+my|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Burmese/Car_seat_safety_(Burmese)_–_ကားထိုင်ခုံဘေးကင်းရေး/?LangType=3081
+my|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-choking-prevention.pdf
+my|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-conjunctivitis.pdf
+my|Constipation|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-constipation.pdf
+my|Croup|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-croup.pdf
+my|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-eczema.pdf
+my|Fever in children|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-fever-in-children.pdf
+my|Gastroenteritis (gastro)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-gastroenteritis.pdf
+my|Safety: Around the home|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-home-safety.pdf
+my|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-pain-relief-for-children.pdf
+my|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-penis-and-foreskin-care.pdf
+my|Safety: Poisoning prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-poisoning-prevention.pdf
+my|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/burmese-vulvovaginitis.pdf
+cnh|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chin_Hakha/Car_seat_safety_(Chin_Hakha)_–_Mawttaw_tthutdan_himnak/
+cnh|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chin-choking-prevention.pdf
+cnh|Safety: Preventing falls|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chin-falls-prevention.pdf
+cnh|Safety: Around the home|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chin-home-safety.pdf
+cnh|Safety: Poisoning prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chin-poisoning-prevention.pdf
+zhs|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Asthma_(Chinese_Simplified)_–_哮喘/
+zhs|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Asthma_–_use_of_spacers_%28Chinese_Simplified%29_–_哮喘（Asthma）——使用储雾器（spacer%29/
+zhs|Asthma – videos|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Asthma_videos_(Chinese_Traditional)_–_氣喘影片/
+zhs|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Car_seat_safety_(Chinese_simplified)_–_安全座椅的安全事项/?LangType=3081
+zhs|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Challenging_behaviour_–_toddlers_and_young_children_(Chinese_Simplified)_–_问题行为——幼儿和低龄儿童/
+zhs|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Constipation_(Chinese_Simplified)_–_便秘/
+zhs|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Croup_(Chinese_Simplified)_–_哮吼/
+zhs|Dehydration in babies and children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Dehydration_in_babies_and_children_(Chinese_simplified)_–_婴幼儿脱水/
+zhs|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Fever_in_children_(Chinese_Simplified)_–_儿童发烧/
+zhs|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Gambling_(Chinese_simplified)_–_赌博_–_青少年和年轻人/
+zhs|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Gastroenteritis_(Chinese_Simplified)_–_肠胃炎/
+zhs|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Hand,_foot_and_mouth_disease_(Chinese_simplified)_–_手足口病/
+zhs|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Head_injury_–_general_advice_(Chinese_Simplified)_–_头部受伤——一般建议/
+zhs|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Head_injury_–_return_to_school_and_sport_(Chinese_Simplified)_–_头部受伤——重返学校生活和恢复体育运动/
+zhs|Measles|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Measles_(Chinese_simplified)_–_麻疹/?LangType=3081
+zhs|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Migraine_(Chinese_Simplified)_-_%e5%81%8f%e5%a4%b4%e7%97%9b/
+zhs|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Pain-relief_medicines_for_children_–_paracetamol_and_ibuprofen_(Chinese_simplified)_–_儿童止痛药——扑热息痛和布洛芬/
+zhs|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Rashes_(Chinese_Simplified)_–_皮疹/
+zhs|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Respiratory_syncytial_virus_(Chinese_Simplified)_–_呼吸道合胞病毒/
+zhs|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Taking_risks_–_teens_and_young_people_(Chinese_Simplified)_–_冒险——青少年和年轻人/
+zhs|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Thunderstorm_asthma_(Chinese_Simplified)_–_风暴性哮喘/
+zhs|Tonsillectomy and adenoidectomy (T&A) – discharge care|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/T_A_(Chinese_Simplified)_T_A——出院护理/
+zhs|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Simplified/Viral_illnesses_(Chinese_Simplified)_–_病毒性疾病/
+zht|Asthma|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-asthma.pdf
+zht|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-bronchiolitis.pdf
+zht|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_Traditional/Car_seat_safety_(Chinese_Traditional)_–_汽車安全座椅/?LangType=3081
+zht|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-conjunctivitis.pdf
+zht|Constipation|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-constipation.pdf
+zht|Croup|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-croup.pdf
+zht|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-eczema.pdf
+zht|Fever in children|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-fever-in-children.pdf
+zht|Gastroenteritis (gastro)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-gastroenteritis.pdf
+zht|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-pain-relief-for-children.pdf
+zht|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-penis-and-foreskin-care.pdf
+zht|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-vulvovaginitis.pdf
+zht|Worms (threadworms)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/chinese-traditional-worms.pdf
+prs|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Asthma_(Dari)_–_نفس_تنگی/
+prs|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Asthma_–_use_of_spacers_(Dari)_–__نفس_تنگی–_استفاده_از_اسپیسرهای_استنشاقی_(spacers)/
+prs|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/dari-burns-prevention.pdf
+prs|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Challenging_behaviour_–_toddlers_and_young_children_(Dari)_–_رفتار_چالش_برانگیز_-_اطفال_نوپا_و_خردسالان/
+prs|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Constipation_(Dari)_–_قبضیت/
+prs|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Croup_(Dari)_–_خناق/
+prs|Dehydration in babies and children|https://webedit.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Dehydration_in_babies_and_children_(Dari)_%E2%80%93_%DA%A9%D9%85_%D8%A2%D8%A8%DB%8C_%D8%A8%D8%AF%D9%86_%D8%AF%D8%B1_%D9%86%D9%88%D8%B2%D8%A7%D8%AF%D8%A7%D9%86_%D9%88_%D8%A7%D8%B7%D9%81%D8%A7%D9%84/
+prs|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Fever_in_children_(Dari)_–_تب_در_اطفال/
+prs|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Gambling_(Dari)_–_قمار_–_نوجوانان_و_جوانان/
+prs|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Gastroenteritis_(Dari)_–_گسترو_یا_التهاب_معده_و_روده/
+prs|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Hand,_foot_and_mouth_disease_(Dari)_%E2%80%93_%D9%85%D8%B1%D8%B6_%D8%AF%D8%B3%D8%AA%D8%8C_%D9%BE%D8%A7_%D9%88_%D8%AF%D9%87%D8%A7%D9%86/
+prs|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Head_injury_–_general_advice_(Dari)_–_جراحت_سر_-_مشوره_عمومی/
+prs|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Head_injury_–_return_to_school_and_sport_(Dari)_–__جراحت_سر_-_بازگشت_به_مکتب_و_سپورت/
+prs|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Migraine_(Dari)_-_%d9%85%db%8c%da%af%d8%b1%d9%86/
+prs|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Pain-relief_medicines_for_children_–_paracetamol_and_ibuprofen_(Dari)_–_دواهای_مسکن_برای_اطفال-_پاراستامول_و_ایبوپروفن/
+prs|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Rashes_(Dari)_%e2%80%93_%d8%ac%d9%88%d8%b4%e2%80%8c%d9%87%d8%a7%db%8c_%d9%be%d9%88%d8%b3%d8%aa%db%8c/
+prs|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Respiratory_syncytial_virus_(Dari)_–_ویروس_سنسیشیال_تنفسی/
+prs|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Taking_risks_–_teens_and_young_people_(Dari)_–_ریسک_کردن_–_نوجوانان_و_جوانان/
+prs|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Thunderstorm_asthma_(Dari)_–_آسم_بعد_از_طوفان/?LangType=3081
+prs|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/Viral_illnesses_(Dari)_–_امراض_ویروسی/
+din|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Asthma_(Dinka)/
+din|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Asthma_–_use_of_spacers_(Dinka)_–__Asthma_–_luɔɔi_ë_spacers/
+din|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Challenging_behaviour_–_toddlers_and_young_children_(Dinka)_–_Duciɛ̈ŋ_rilic_apɛi_-_mïthkor_apɛi_ku_mïth_cï_ŋuɛ̈ɛ̈n/
+din|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Constipation_(Dinka)_–_Kuën_ë_yic/
+din|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Croup_(Dinka)_–_Tuany_ë_Röl/
+din|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Fever_in_children_(Dinka)_–_Atuɔ̈c/alɛ̈ɛ̈th_tënë_mïth/
+din|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Gastroenteritis_(Dinka)_–_Tuany_ë_yäc_ku_cïn_buɔ̈ɔ̈tiic/
+din|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Head_injury_–_general_advice_(Dinka)_–_Tëtökŋääth_ë_Nhom_–_kuat_ë_wëët/
+din|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Head_injury_–_return_to_school_and_sport_(Dinka)_–_Tetök/ŋääth_-_dhuk_në_thukulic_ku_pol_kura/
+din|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Rashes_(Dinka)_–_Akuɔ̈k/
+din|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Respiratory_syncytial_virus_(Dinka)_–_Kɔ̈m_ë_respiratory_syncytial_virus/
+din|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dinka/Viral_illnesses_(Dinka)_–_Tuanytuɛɛny_ke_käm/
+fa|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Asthma_(Farsi)_–_آسم/
+fa|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Asthma_–_use_of_spacers_(Farsi)_–__آسم_–_استفاده_از_اسپیسر/
+fa|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-bronchiolitis.pdf
+fa|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/farsi-burns-prevention.pdf
+fa|Car seat safety|https://www.rch.org.au/uploadedFiles/Main/Content/kidsinfo/farsi-car-seat-safety.pdf
+fa|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Challenging_behaviour_–_toddlers_and_young_children_(Farsi)_–_رفتار_چالش_برانگیز_-کودکان_نوپا_و_خردسالان/
+fa|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-conjunctivitis.pdf
+fa|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Constipation_(Farsi)_–_یبوست/
+fa|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Croup_(Farsi)_–_خروسک_(کرو‌پ)/
+fa|Dehydration in babies and children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Dehydration_in_babies_and_children_(Farsi)_–_کم_آبی_بدن_در_نوزادان_و_کودکان/
+fa|Dog bite prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/farsi-dog-bite-prevention.pdf
+fa|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-eczema.pdf
+fa|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Fever_in_children_(Farsi)_–_تب_در_کودکان/
+fa|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Gastroenteritis_(Farsi)_–_گاستروانتریت_(گاسترو)/
+fa|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Gambling_(Farsi)_–_قمار_-_نوجوانان_و_جوانان/
+fa|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Hand,_foot_and_mouth_disease_(Farsi)_–_بیماری_دست،_پا_و_دهان/
+fa|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Head_injury_%e2%80%93_general_advice_(Farsi)_%e2%80%93_%d8%a2%d8%b3%db%8c%d8%a8_%d8%a8%d9%87_%d8%b3%d8%b1_-_%d8%aa%d9%88%d8%b5%db%8c%d9%87%e2%80%8c%d9%87%d8%a7%db%8c_%da%a9%d9%84%db%8c/
+fa|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Head_injury_–_return_to_school_and_sport_(Farsi)_–_آسیب_به_سر_-_بازگشت_به_مدرسه_و_ورزش/
+fa|Safety: Around the home|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/farsi-home-safety.pdf
+fa|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Migraine_(Farsi)_-_%d9%85%db%8c%da%af%d8%b1%d9%86/
+fa|Safety: Backyards and playgrounds|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/farsi-outdoor-safety.pdf
+fa|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Pain-relief_medicines_for_children_–_paracetamol_and_ibuprofen_(Farsi)_–_داروهای_مسکن_برای_کودکان_-_پاراستامول_و_ایبوپروفن/
+fa|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-penis-and-foreskin-care.pdf
+fa|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Rashes_(Farsi)_–_بثورات_پوستی/
+fa|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Respiratory_syncytial_virus_(Farsi)_%e2%80%93_%d9%88%db%8c%d8%b1%d9%88%d8%b3_%d8%b3%db%8c%d9%86%e2%80%8c%d8%b3%db%8c%d8%b4%db%8c%d8%a7%d9%84_%d8%aa%d9%86%d9%81%d8%b3%db%8c_%db%8c%d8%a7_%d9%88%db%8c%d8%b1%d9%88%d8%b3_%d9%be%db%8c%d9%88%d8%b3%d8%aa%d9%87%e2%80%8c%db%8c%d8%a7%d8%ae%d8%aa%d9%87%e2%80%8c%d8%a7%db%8c_%d8%aa%d9%86%d9%81%d8%b3%db%8c_%d8%a2%d8%b1_%d8%a7%d8%b3/
+fa|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Taking_risks_–_teens_and_young_people_(Farsi)_–_ریسک_کردن_-_نوجوانان_و_جوانان/
+fa|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Thunderstorm_asthma_(Farsi)_–_آسم_پس_از_طوفان/?LangType=3081
+fa|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Viral_illnesses_(Farsi)_%e2%80%93_%d8%a8%db%8c%d9%85%d8%a7%d8%b1%db%8c%e2%80%8c%d9%87%d8%a7%db%8c_%d9%88%db%8c%d8%b1%d9%88%d8%b3%db%8c/
+fa|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/persian-vulvovaginitis.pdf
+fa|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Water_safety_(Farsi)_–_ایمنی_آب/
+kar|Asthma|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-asthma.pdf
+kar|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-bronchiolitis.pdf
+kar|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-burns-prevention.pdf
+kar|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-conjunctivitis.pdf
+kar|Constipation|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-constipation.pdf
+kar|Croup|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-croup.pdf
+kar|Dog bite prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-dog-bite-prevention.pdf
+kar|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-eczema.pdf
+kar|Fever in children|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-fever-in-children.pdf
+kar|Gastroenteritis (gastro)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-gastroenteritis.pdf
+kar|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-pain-relief-for-children.pdf
+kar|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-penis-and-foreskin-care.pdf
+kar|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-vulvovaginitis.pdf
+kar|Water safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/karen-water-safety.pdf
+km|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedFiles/Main/Content/kidsinfo/khmer-burns-prevention.pdf
+km|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Khmer/Car_seat_safety_(Khmer)_–_សុវត្ថិភាពនៃកៅអីសុវត្ថិភាពក្នុងរថយន្ត/?LangType=3081
+km|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedFiles/Main/Content/kidsinfo/khmer-choking-prevention.pdf
+km|Dog bite prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-dog-bite-prevention.pdf
+km|Safety: Preventing falls|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-falls-prevention.pdf
+km|Safety: Around the home|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-home-safety.pdf
+km|Safety: Poisoning prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-poisoning-prevention.pdf
+km|Safety: Backyards and playgrounds|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-outdoor-safety.pdf
+km|Water safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/khmer-water-safety.pdf
+om|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Asthma_(Oromo)_–_Asmii/
+om|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Asthma_–_use_of_spacers_(Oromo)_–_Asthma_-_itti_fayyadama_addaan_baastotaa/
+om|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Challenging_behaviour_–_toddlers_and_young_children_(Oromo)_–_Amala_rakkisaa_–_daa_immanii_fi_ijoollee_xixiqqoo/
+om|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Constipation_(Oromo)_–_Garaa_goksaa/
+om|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Croup_(Oromo)_–_Qufaa/
+om|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Fever_in_children_(Oromo)_–_Ho_a_(layidaa)_qaamaa_daa_immanii/
+om|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Gastroenteritis_(Oromo)_–_Gastroo/
+om|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Head_injury_–_general_advice_(Oromo)_–_Miidhama_mataa_–_gorsa_waliigalaa/
+om|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Head_injury_–_return_to_school_and_sport_(Oromo)_–_Miidhaan_mataa_–erga_irra_gahee_booda_gara_mana_barumsaa_fi_ispoortiitti_deebi_uu/
+om|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Rashes_(Oromo)_–_Shifiiwwan/
+om|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Respiratory_syncytial_virus_(Oromo)_–_Vaayiresii_Seelii_Hargansuu/
+om|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Oromo/Viral_illnesses_(Oromo)_–_Dhukkuboota_Vaayirasii/
+pa|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Asthma_(Punjabi)_–_ਦਮਾ_ਰੋਗ/
+pa|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Asthma_–_use_of_spacers_(Punjabi)_–_ਦਮਾ_ਰੋਗ_-_ਸਪੇਸਰ_ਦੀ_ਵਰਤੋਂ_ਕਰਨਾ/
+pa|Burns and scalds – prevention and first aid|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/punjabi-burns-prevention.pdf
+pa|Car seat safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/punjabi-car-seat-safety.pdf
+pa|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Challenging_behaviour_–_toddlers_and_young_children_(Punjabi)_–_ਚੁਣੌਤੀਪੂਰਨ_ਵਿਵਹਾਰ_-_ਬਾਲ_ਅਤੇ_ਛੋਟੇ_ਬੱਚੇ/
+pa|Safety: Choking, suffocation and strangulation prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/punjabi-choking-prevention.pdf
+pa|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Constipation_(Punjabi)_–_ਕਬਜ਼/
+pa|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Croup_(Punjabi)_–_ਕਰੁੱਪ_(ਖਰਖਰੀ)/
+pa|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Fever_in_children_(Punjabi)_–_ਬੱਚਿਆਂ_ਵਿੱਚ_ਬੁਖ਼ਾਰ/
+pa|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Gastroenteritis_(Punjabi)_–_ਗੈਸਟ੍ਰੋਐਂਟਰਾਇਟਿਸ/
+pa|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Head_injury_–_general_advice_(Punjabi)_–_ਸਿਰ_ਦੀ_ਸੱਟ_-_ਆਮ_ਜਨਤਕ_ਸਲਾਹ/
+pa|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Head_injury_–_return_to_school_and_sport_(Punjabi)_–_ਸਿਰ_ਦੀ_ਸੱਟ_-_ਸਕੂਲ_ਅਤੇ_ਖੇਡਾਂ_ਵਿੱਚ_ਵਾਪਸੀ/
+pa|Safety: Poisoning prevention|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/punjabi-poisoning-prevention.pdf
+pa|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Rashes_(Punjabi)_–_ਧੱਫੜ_(ਛਪਾਕੀ)/
+pa|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Respiratory_syncytial_virus_(Punjabi)_–_ਰੈਸਪੀਰੇਟਰੀ_ਸਿੰਸੀਸ਼ੀਅਲ_(ਸਾਹ_ਪ੍ਰਣਾਲੀ_ਦਾ)_ਵਾਇਰਸ/
+pa|Water safety|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/punjabi-water-safety.pdf
+pa|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Viral_illnesses_(Punjabi)_–_ਵਾਇਰਲ_ਬਿਮਾਰੀਆਂ/
+so|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Asthma_(Somali)_–_Neefta/
+so|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Asthma_–_use_of_spacers_(Somali)_–_Neefta_-_isticmaalka_mishiinka_spacers-ka/
+so|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/somali-bronchiolitis.pdf
+so|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Challenging_behaviour_–_toddlers_and_young_children_(Somali)_–_Dabeecadaha_Qallafsan_-_carruurta_socod_baradka_ah_iyo_carruurta_yaryar/
+so|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/somali-conjunctivitis.pdf
+so|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Constipation_(Somali)_–_Calool-fadhiga/
+so|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Croup_(Somali)_–_Xiiqdheer/
+so|Dehydration in babies and children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Dehydration_in_babies_and_children_(Somali)_–_Fuuqbaxa_ku_dhaca_dhallaanka_iyo_carruurta/
+so|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/somali-eczema.pdf
+so|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Fever_in_children_(Somali)_–_Qandhada_carruurta/
+so|Gambling - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Gambling_(Somali)_%E2%80%93_Khamaarka_%E2%80%93_kurayada_iyo_dhalinyarada/
+so|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Gastroenteritis_(Somali)_–_Caloosha/
+so|Hand, foot and mouth disease|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Hand,_foot_and_mouth_disease_(Somali)_%E2%80%93_Cudurka_gacanta,_cagaha_iyo_afka/
+so|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Head_injury_–_general_advice_(Somali)_–_Dhaawaca_madaxa_-_talo_guud/
+so|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Head_injury_–_return_to_school_and_sport_(Somali)_–_Dhaawaca_madaxa_-_ku_laabashada_dugsiga_iyo_ciyaaraha/
+so|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Pain-relief_medicines_for_children_–_paracetamol_and_ibuprofen_(Somali)_–_Daawooyinka_ka_hortagga_xanuunka_ee_carruurta_–_paracetamol_iyo_ibuprofen/
+so|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/somali-penis-and-foreskin-care.pdf
+so|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Rashes_(Somali)_–_Finan/furuuruc/
+so|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Respiratory_syncytial_virus_(Somali)_–_Fayraska_isku_dhafan_ee_neefsashada/
+so|Migraine|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Migraine_(Somali)_%e2%80%93_Madax-xanuun/
+so|Taking risks - teens and young people|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Taking_risks_–_teens_and_young_people_(Somali)_–_U_bareerista_khatarta_-_kurayda_iyo_dhalinyarada/
+so|Thunderstorm asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Thunderstorm_asthma_(Somali)_–_Neefta_ka_dhalata_onkodka/?LangType=3081
+so|Tonsillectomy and adenoidectomy (T&A) – discharge care|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/T_A_(Somali)_T_A_%e2%80%93_daryeelka_bukaanka_aan_isbitaalka_jiifan_doonin/
+so|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Viral_illnesses_(Somali)_–_Cudurrada_fayraska/
+so|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/somali-vulvovaginitis.pdf
+so|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/Water_safety_(Somali)_–_Badbaadada_biyaha/
+tr|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Asthma_(Turkish)_–_Astım/
+tr|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Asthma_–_use_of_spacers_(Turkish)_–_Astım__Spacer_(hazne)_kullanımı/
+tr|Bronchiolitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-bronchiolitis.pdf
+tr|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Challenging_behaviour_–_toddlers_and_young_children_(Turkish)_–_Zorlayıcı_davranışlar__Küçük_çocuklar/
+tr|Conjunctivitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-conjunctivitis.pdf
+tr|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Constipation_(Turkish)_–_Kabızlık/
+tr|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Croup_(Turkish)_–_Krup_Hastalığı/
+tr|Eczema (atopic dermatitis)|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-eczema.pdf
+tr|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Fever_in_children_(Turkish)_–_Çocuklarda_ateş/
+tr|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Gastroenteritis_(Turkish)_–_Gastroenterit/
+tr|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Head_injury_–_general_advice_(Turkish)_–_Kafa_travması__Genel_tavsiye/
+tr|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Head_injury_–_return_to_school_and_sport_(Turkish)_–__Kafa_travması__Okula_ve_spora_dönüş/
+tr|Pain-relief medicine for children – paracetamol and ibuprofen|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-pain-relief-for-children.pdf
+tr|Penis and foreskin care|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-penis-and-foreskin-care.pdf
+tr|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Rashes_(Turkish)_–_Döküntü/
+tr|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Respiratory_syncytial_virus_(Turkish)_–_Solunum_sinsityal_virüsü/
+tr|Tonsillectomy and adenoidectomy (T&A) – discharge care|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/T_A_(Turkish)_–_Taburculuk_sonrası_bakım/
+tr|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Turkish/Viral_illnesses_(Turkish)_–_Viral_hastalıklar/
+tr|Vulvovaginitis|https://www.rch.org.au/uploadedfiles/main/content/kidsinfo/turkish-vulvovaginitis.pdf
+ur|Asthma|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Asthma_(Urdu)_–_دمہ/
+ur|Asthma spacers|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Asthma_–_use_of_spacers_(Urdu)_–_دمہ_-_سپیسرز_کا_استعمال/
+ur|Understanding behaviour – toddlers and young children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Challenging_behaviour_–_toddlers_and_young_children_(Urdu)_–_مشکل_رویّہ_-_ٹوڈلرز_اور_چھوٹے_بچے/
+ur|Constipation|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Constipation_(Urdu)_–_قبض/
+ur|Croup|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Croup_(Urdu)_–_کروپ_(گلے_میں_تکلیف_اور_کھانسی)/
+ur|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Fever_in_children_(Urdu)_–_بچوں_کا_بخار/
+ur|Gastroenteritis (gastro)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Gastroenteritis_(Urdu)_–_گیسٹرو_یعنی_آنتوں_کا_انفیکشن/
+ur|Head injuries|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Head_injury_–_general_advice_(Urdu)_–_سر_کی_چوٹ_-_عمومی_مشورے/
+ur|Head injury – return to school and sport|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Head_injury_–_return_to_school_and_sport_(Urdu)_–_سر_کی_چوٹ_-_سکول_اور_کھیل_دوبارہ_شروع_کرنا/
+ur|Rashes|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Rashes_(Urdu)_–_جلد_پر_دانے_یا_سرخی/
+ur|Respiratory syncytial virus (RSV)|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Respiratory_syncytial_virus_(Urdu)_–_نظام_تنفّس_کے_خلیات_میں_وائرس/
+ur|Viral illnesses|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Urdu/Viral_illnesses_(Urdu)_–_وائرسوں_سے_ہونے_والی_بیماریاں/
+vg|Croup|https://www.rch.org.au/uploadedFiles/Main/Content/translation-resources/AI2622_RCH-Croup_web.pdf
+vg|Cough|https://www.rch.org.au/uploadedFiles/Main/Content/translation-resources/AI2742_RCH_Cough_web.pdf
+vg|Hand, foot and mouth disease|https://www.rch.org.au/uploadedFiles/Main/Content/translation-resources/AI2742_RCH_HFMD_web.pdf
+kar|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chin_Hakha/Car_seat_safety_(Chin_Hakha)_–_Mawttaw_tthutdan_himnak/|RCH’s Karen page links to the Chin Hakha version of this sheet.
+prs|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Water_safety_(Farsi)_–_ایمنی_آب/|RCH’s Dari page links to the Farsi version of this sheet.

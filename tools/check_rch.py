@@ -46,14 +46,23 @@ class Fetcher:
                 last = e; time.sleep(3 * (attempt + 1))
         raise RuntimeError(f"could not read {url}: {last}")
 
-    def status(self, url):
-        """HTTP status, or None if the server couldn't be reached (never treated as broken)."""
+    def status(self, url, confirm=True):
+        """HTTP status, or None if the server couldn't be reached (never treated as broken).
+        A failure is only reported if it repeats after a pause, using a full GET request."""
+        st = self._status(url)
+        if confirm and st and st >= 400 and not self.fixtures:
+            time.sleep(20)
+            st2 = self._status(url, methods=("GET",))
+            st = st2 if (st2 and st2 >= 400) else (st2 or None)
+        return st
+
+    def _status(self, url, methods=("HEAD", "GET")):
         if self.fixtures:
             dead = (self.fixtures / "dead_links.txt")
             dead = set(read_lines(dead)) if dead.exists() else set()
             return 404 if to_path(url) in {to_path(d) for d in dead} else 200
         target = quote(url, safe=":/?=&%#")
-        for method in ("HEAD", "GET"):
+        for method in methods:
             try:
                 req = urllib.request.Request(target, method=method, headers={"User-Agent": UA})
                 with urllib.request.urlopen(req, timeout=30) as r:

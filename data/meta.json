@@ -1,1 +1,45 @@
-{"checked": "2026-12-14", "translated_only": [{"t": "Dog bite prevention", "id": "tr:dog-bite-prevention", "k": "dog bite"}]}
+{
+ "checked": "2026-12-14",
+ "translated_only": [
+  {
+   "t": "Dog bite prevention",
+   "id": "tr:dog-bite-prevention",
+   "k": "dog bite"
+  },
+  {
+   "t": "Translated fact sheets",
+   "id": "tr:translated-fact-sheets",
+   "k": ""
+  },
+  {
+   "t": "Arabic – العربية",
+   "id": "tr:arabic",
+   "k": ""
+  },
+  {
+   "t": "Chinese simplified",
+   "id": "tr:chinese-simplified",
+   "k": ""
+  },
+  {
+   "t": "Dari – دری",
+   "id": "tr:dari",
+   "k": ""
+  },
+  {
+   "t": "Farsi",
+   "id": "tr:farsi",
+   "k": ""
+  },
+  {
+   "t": "Somali",
+   "id": "tr:somali",
+   "k": ""
+  },
+  {
+   "t": "Vietnamese",
+   "id": "tr:vietnamese",
+   "k": ""
+  }
+ ]
+}

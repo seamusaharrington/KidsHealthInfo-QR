@@ -307,3 +307,28 @@ vg|Cough|https://www.rch.org.au/uploadedFiles/Main/Content/translation-resources
 vg|Hand, foot and mouth disease|https://www.rch.org.au/uploadedFiles/Main/Content/translation-resources/AI2742_RCH_HFMD_web.pdf
 kar|Car seat safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chin_Hakha/Car_seat_safety_(Chin_Hakha)_–_Mawttaw_tthutdan_himnak/|RCH’s Karen page links to the Chin Hakha version of this sheet.
 prs|Water safety|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/Water_safety_(Farsi)_–_ایمنی_آب/|RCH’s Dari page links to the Farsi version of this sheet.
+# Added by monthly check 2026-12-14
+ar|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+ar|Arabic – العربية|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Arabic/
+my|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+cnh|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+zhs|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+zhs|Chinese simplified|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Chinese_simplified/
+zht|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+prs|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+prs|Dari – دری|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Dari/
+din|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+fa|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+fa|Farsi|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Farsi/
+kar|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+km|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+om|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+pa|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+pa|Fever in children|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Punjabi/Fever_in_children_(Punjabi)_–_ਬੱਚਿਆਂ_ਵਿੱਚ_ਬੁਖ਼ਾਰ/
+so|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+so|Somali|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Somali/
+tr|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+ur|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+vi|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/
+vi|Vietnamese|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/
+vg|Translated fact sheets|https://www.rch.org.au/kidsinfo/translated-fact-sheets/Translated_fact_sheets/

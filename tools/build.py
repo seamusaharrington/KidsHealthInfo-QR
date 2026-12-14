@@ -3,7 +3,7 @@
 Run from the repo root:  python tools/build.py
 """
 import hashlib, json, re, sys, datetime
-from khidata import ROOT, TOOLS, resolve, load_languages, load_meta
+from khidata import ROOT, TOOLS, resolve, load_languages, load_meta, load_emergency
 
 data, problems = resolve()
 if problems:
@@ -11,6 +11,9 @@ if problems:
     sys.exit(1)
 
 meta = load_meta()
+emergency, em_missing = load_emergency(data)
+if em_missing:
+    print("Emergency tab: skipped (not in the app right now): " + "; ".join(em_missing))
 langs = [{"c": l["c"], "en": l["en"], "nat": l["nat"],
           "p": f"/kidsinfo/translated-fact-sheets/{l['idx']}/"} for l in load_languages()]
 checked = datetime.date.fromisoformat(meta["checked"]).strftime("%-d %b %Y")
@@ -18,6 +21,7 @@ checked = datetime.date.fromisoformat(meta["checked"]).strftime("%-d %b %Y")
 html = (TOOLS / "template.html").read_text(encoding="utf-8")
 html = html.replace("__QRLIB__", (TOOLS / "qrcode.js").read_text(encoding="utf-8"))
 html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+html = html.replace("__EMERG__", json.dumps(emergency, ensure_ascii=False, separators=(",", ":")))
 html = html.replace("__LANGS__", json.dumps(langs, ensure_ascii=False, separators=(",", ":")))
 html = html.replace("Fact sheet list captured __CAPTURED__", "Fact sheet list checked against RCH __CAPTURED__")
 html = html.replace("__CAPTURED__", checked).replace("__COUNT__", str(len(data)))

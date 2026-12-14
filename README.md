@@ -24,6 +24,7 @@ To run it now: **Actions → Monthly RCH check → Run workflow**.
 | `data/sheets.txt` | English sheets (`Title\|link`), RCH cross-references (`Alias>Title`) and ED search terms (`~words>Title`) |
 | `data/translations.txt` | Translated versions: `language code\|English title\|link\|optional note` |
 | `data/translation_titles.txt` | How RCH names translated sheets → the English title, used to match new translations |
+| `data/emergency.txt` | The Emergency tab: `## Group` headings, then sheet titles in order |
 | `data/meta.json` | Date of last check, and sheets that exist only in translation |
 | `tools/languages.txt` | The 16 languages and Easy Read guides |
 

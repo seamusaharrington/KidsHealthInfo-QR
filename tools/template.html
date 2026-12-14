@@ -27,7 +27,10 @@ h1 small{display:block;font-size:12.5px;font-weight:400;opacity:.85;margin-top:2
 .search input:focus{box-shadow:0 0 0 3px #7fd3df}
 .search .clear{position:absolute;right:6px;top:5px;width:40px;height:40px;border:0;background:none;font-size:22px;color:var(--muted);display:none}
 .tabs{display:flex;gap:6px;margin-top:10px}
-.tab{flex:1;min-height:40px;border:0;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:14.5px;font-weight:550}
+.tab{flex:1 1 0;min-width:0;min-height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:14.5px;font-weight:550;padding:4px 6px;line-height:1.15}
+@media (max-width:420px){ .tabs{gap:5px} .tab{font-size:13.5px} }
+@media (max-width:370px){ .tab{font-size:12.5px;padding:4px 3px} }
+.jump{display:flex;gap:6px;overflow-x:auto;margin:4px 0 6px;padding:2px 2px 6px;-webkit-overflow-scrolling:touch}
 .tab[aria-selected=true]{background:#fff;color:var(--brand)}
 .tab .count{font-weight:400;opacity:.75}
 main{flex:1;padding:10px 12px 120px}
@@ -48,7 +51,7 @@ main{flex:1;padding:10px 12px 120px}
 .row .act.add.on{color:var(--brand-2)}
 .row .act:hover{background:#f6fafb}
 mark{background:#fff1b8;color:inherit;border-radius:3px}
-.section{font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:16px 6px 6px;font-weight:600}
+.section{scroll-margin-top:210px;font-size:12.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:16px 6px 6px;font-weight:600}
 .empty{background:var(--card);border:1px dashed #b9cbd0;border-radius:var(--radius);padding:22px 18px;color:var(--muted);font-size:15px;line-height:1.5}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px}
 .btn{min-height:44px;border-radius:11px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:15px}
@@ -128,6 +131,7 @@ body.sheet #printSheet{display:block}
     </div>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" data-tab="pinned" aria-selected="false">★ Pinned <span class="count" id="pinCount"></span></button>
+      <button class="tab" role="tab" data-tab="emerg" aria-selected="false">Emergency</button>
       <button class="tab" role="tab" data-tab="all" aria-selected="true">All A–Z</button>
       <button class="tab" role="tab" data-tab="lang" aria-selected="false">By language</button>
     </div>
@@ -188,6 +192,7 @@ __QRLIB__
 "use strict";
 var BASE = "https://www.rch.org.au";
 var SHEETS = __DATA__;   // [{t:title, p:path, a:[aliases]}]
+var EMERG = __EMERG__;      // [{g: heading, ids: [sheet id]}]
 var LANGMETA = __LANGS__;   // [{c:code, en, nat, p:index path}]
 
 /* ---------- data prep ---------- */
@@ -369,6 +374,13 @@ function render(){
         '<button class="btn" data-tool="clearPins">Clear pins</button></div>'+
         '<ul class="list">'+pins.map(function(id){ return rowHtml(BYID[id], [], {sub: BYID[id].p.indexOf("translated")>=0?"Translated sheets":""}); }).join("")+'</ul>';
     }
+  } else if(tab==="emerg"){
+    var jump = '<div class="jump">'+EMERG.map(function(g,i){ return '<button class="chip" data-tool="jump" data-i="'+i+'">'+esc(g.g)+'</button>'; }).join("")+'</div>';
+    html = '<div class="hint">Leaflets most often given in the emergency department. Search still covers every sheet.</div>'+jump+
+      EMERG.map(function(g,i){
+        var rows = g.ids.map(function(id){ return BYID[id]; }).filter(Boolean);
+        return rows.length ? '<div class="section" id="eg'+i+'">'+esc(g.g)+'</div><ul class="list">'+rows.map(function(s){ return rowHtml(s, []); }).join("")+'</ul>' : "";
+      }).join("");
   } else if(tab==="lang"){
     if(langSel) html = langListHtml(LANG[langSel], true);
     else html = '<div class="hint">Choose the family’s language to see every sheet RCH has translated into it. You can also type a language into search, e.g. “croup arabic”.</div><ul class="list">'+
@@ -419,7 +431,7 @@ function toggleBundle(id){
 
 main.addEventListener("click", function(e){
   var tool = e.target.closest("[data-tool]");
-  if(tool){ runTool(tool.dataset.tool); return; }
+  if(tool){ runTool(tool.dataset.tool, tool); return; }
   var btn = e.target.closest("[data-act]"); if(!btn) return;
   if(btn.dataset.act==="lang"){ langSel = btn.dataset.code; render(); window.scrollTo(0,0); return; }
   var row = btn.closest(".row"), id = row.dataset.id, act = btn.dataset.act;
@@ -428,12 +440,13 @@ main.addEventListener("click", function(e){
   else if(act==="bundle"){ toggleBundle(id); render(); }
 });
 
-function runTool(t){
+function runTool(t, el){
   if(t==="share"){
     copyText(pinCode(pins), "Pin code copied. A colleague pastes it into Import pins.");
   } else if(t==="import"){ openImport(); }
   else if(t==="print"){ printSheet(pins); }
   else if(t==="langBack"){ langSel = null; render(); }
+  else if(t==="jump"){ var el = document.getElementById("eg"+el.dataset.i); if(el) el.scrollIntoView({behavior:"smooth", block:"start"}); }
   else if(t==="bundleAll"){ pins.forEach(function(id){ if(bundle.indexOf(id)<0) bundle.push(id); }); render(); }
   else if(t==="clearPins"){
     if(clearArmed){ pins = []; savePins(); clearArmed=false; render(); toast("Pins cleared"); }
@@ -571,7 +584,7 @@ var tt;
 function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(function(){ t.classList.remove("show"); },2200); }
 
 window.KHIQR = {qrSvg:qrSvg, sheets:SHEETS, fullUrl:fullUrl};   // for testing
-if(tab==="all" && pins.length) tab = "pinned";
+if(tab==="all") tab = pins.length ? "pinned" : (EMERG.length ? "emerg" : "all");
 render();
 })();
 </script>

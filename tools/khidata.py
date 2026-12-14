@@ -93,6 +93,31 @@ def load_broken():
     return {path_key(l.split("|")[0]) for l in read_lines(f) if l.strip() and not l.startswith("#")}
 
 
+def load_emergency(data):
+    """[{g: heading, ids: [sheet id]}], skipping titles that aren't in the app; also returns the misses."""
+    by_title = {}
+    for s in data:
+        by_title[s["t"]] = s.get("id") or s["p"]
+        for a in s["a"]:
+            by_title.setdefault(a, s.get("id") or s["p"])
+    groups, missing = [], []
+    f = DATA / "emergency.txt"
+    if not f.exists():
+        return groups, missing
+    for line in read_lines(f):
+        line = line.strip()
+        if not line or (line.startswith("#") and not line.startswith("##")):
+            continue
+        if line.startswith("##"):
+            groups.append({"g": line.lstrip("#").strip(), "ids": []})
+        elif line in by_title and groups:
+            if by_title[line] not in groups[-1]["ids"]:
+                groups[-1]["ids"].append(by_title[line])
+        else:
+            missing.append(line)
+    return [g for g in groups if g["ids"]], missing
+
+
 def load_meta():
     return json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
 

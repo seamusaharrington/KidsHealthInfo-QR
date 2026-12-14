@@ -1,0 +1,108 @@
+# Leaflets shown on the Emergency tab, in this order.
+# "## Heading" starts a group. Each other line is a sheet title exactly as in sheets.txt.
+# A title that doesn't match (or whose link is currently broken) is skipped, so this never stops the build.
+
+## Breathing
+Asthma
+Asthma spacers
+Thunderstorm asthma
+Bronchiolitis
+Croup
+Cough
+Pneumonia
+Respiratory syncytial virus (RSV)
+Whooping cough
+
+## Fever and infection
+Fever in children
+Viral illnesses
+Flu (influenza)
+Coronavirus COVID-19
+Middle ear infection (otitis media)
+Tonsillitis
+Conjunctivitis
+Urinary tract infection (UTI)
+Cellulitis
+Hand, foot and mouth disease
+Chickenpox
+Measles
+Kawasaki disease
+Sepsis
+
+## Tummy and fluids
+Gastroenteritis (gastro)
+Dehydration in babies and children
+Nasogastric tubes
+Abdominal pain
+Constipation
+Mesenteric adenitis
+Reflux (GOR) and GORD
+Swallowed objects
+Button battery safety
+
+## Fits, headache and limp
+Febrile seizures
+Seizures – safety issues and how to help
+Midazolam for seizures
+Headaches
+Migraine
+Transient synovitis (irritable hip)
+
+## Head and limb injuries
+Head injuries
+Head injury – return to school and sport
+Fractures (broken bones)
+Buckle fracture
+Fracture care: wrist
+Fracture care: arm
+Supracondylar elbow fracture (broken bone just above the elbow)
+Fracture care: clavicle (collar bone)
+Hand fracture
+Fracture care: leg
+Toddler's fracture
+Pulled elbow
+Injury care: shoulder dislocation
+Ankle sprains
+Plaster cast care
+Crutches
+Hard collar (Aspen collar)
+
+## Wounds, burns and bites
+Cuts, grazes, and lacerations
+Glue and stitches care
+Wound care
+Tetanus prone wounds
+Burns and scalds – prevention and first aid
+Mouth injuries and dislodged teeth
+Nosebleeds
+Insect bites and stings
+
+## Skin and allergy
+Rashes
+Hives (urticaria)
+Allergic and anaphylactic reactions
+Eczema (atopic dermatitis)
+Impetigo (school sores)
+Nappy rash
+
+## Babies
+Crying and unsettled babies
+Breath holding
+
+## Medicines and procedures
+Pain-relief medicine for children – paracetamol and ibuprofen
+How to give your child medicine
+Antibiotics
+Corticosteroid medicine
+Reducing your child's discomfort during procedures
+Sedation for procedures
+Urine tests
+Lumbar puncture
+X-ray
+CT scan
+Ultrasound
+
+## Safety and wellbeing
+Safety: Poisoning prevention
+Water safety
+Mental health support – teens and young people

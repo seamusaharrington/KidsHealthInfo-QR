@@ -1,6 +1,6 @@
 // Offline support for the Kids Health Info QR Finder.
 // Bump VERSION whenever you upload a new index.html so phones pick up the change.
-const VERSION = "khiqr-6cdc111fda";
+const VERSION = "khiqr-c012c92f70";
 const FILES = [
   "./",
   "./index.html",

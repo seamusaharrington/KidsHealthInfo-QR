@@ -707,7 +707,3 @@ Your child's hospital stay|Your_childs_hospital_stay/
 ~ct head>CT scan
 ~xray x ray>X-ray
 ~viral illness virus>Viral illnesses
-
-# Added by monthly check 2026-12-14
-Impetigo|impetigo/
->Interacting with your baby

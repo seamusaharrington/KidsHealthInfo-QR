@@ -1,5 +1,5 @@
 """Read and write the finder's data files. Shared by build.py and check_rch.py."""
-import json, re, pathlib
+import json, re, pathlib, unicodedata
 from urllib.parse import unquote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -14,7 +14,7 @@ def read_lines(path):
 
 def to_path(url_or_path):
     """Any RCH link -> decoded site path, e.g. /kidsinfo/fact_sheets/Croup/"""
-    u = unquote(url_or_path.strip())
+    u = unicodedata.normalize("NFC", unquote(url_or_path.strip()))
     u = re.sub(r"^https?://(www|webedit)\.rch\.org\.au", "", u, flags=re.I)
     u = re.sub(r"[?#].*$", "", u)
     if not u.startswith("/"):
@@ -86,6 +86,13 @@ def loose(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def load_broken():
+    f = DATA / "broken.txt"
+    if not f.exists():
+        return set()
+    return {path_key(l.split("|")[0]) for l in read_lines(f) if l.strip() and not l.startswith("#")}
+
+
 def load_meta():
     return json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
 
@@ -113,6 +120,11 @@ def resolve():
     def find(target):
         return sheets.get(target) or next((x for x in sheets.values() if target in x["a"]), None)
 
+    broken = load_broken()
+    hidden = []
+    for s in sheets.values():
+        if s["p"] and path_key(s["p"]) in broken:
+            hidden.append(s["t"]); s["p"] = None
     problems = []
     for a, target in aliases:
         s = find(target)
@@ -129,11 +141,15 @@ def resolve():
         s = find(r["title"])
         if not s:
             problems.append(f"translation {r['lang']} points to unknown sheet '{r['title']}'"); continue
-        tr = s.setdefault("tr", {})
         p = to_path(r["url"])
+        if path_key(p) in broken:
+            continue
+        tr = s.setdefault("tr", {})
         if r["lang"] in tr and not tr[r["lang"]].lower().endswith(".pdf"):
             continue  # keep the web page when RCH also has a PDF
         tr[r["lang"]] = p
         if r["note"]:
             s.setdefault("trn", {})[r["lang"]] = r["note"]
-    return sorted(sheets.values(), key=lambda s: s["t"].lower()), problems
+    # a sheet with no working English link and no working translation is left out until it works again
+    out = [s for s in sheets.values() if s["p"] or s.get("tr")]
+    return sorted(out, key=lambda s: s["t"].lower()), problems

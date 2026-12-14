@@ -139,7 +139,16 @@ def main():
     translations = load_translations()
     titles_map = load_translation_titles()
     langs = load_languages()
-    log = {"added_sheets": [], "added_aliases": [], "added_translations": [], "new_translated_only": [],
+    def works(url):
+        if args.no_linkcheck:
+            return True
+        st = fx.status(url)
+        if not st or st >= 400:
+            log["skipped_new"].append(f"{unquote(url)} (HTTP {st or 'no response'})")
+            return False
+        return True
+
+    log = {"skipped_new": [], "added_sheets": [], "added_aliases": [], "added_translations": [], "new_translated_only": [],
            "removed_sheets": [], "removed_translations": [], "broken_kept": [], "unreadable": []}
 
     # ---- read RCH ----
@@ -160,7 +169,8 @@ def main():
                 continue
         m = SEE.match(text)
         if m:
-            see_refs.append((m.group(1).strip(), m.group(2).strip(), p))
+            if m.group(1).strip():
+                see_refs.append((m.group(1).strip(), m.group(2).strip(), p))
         else:
             listed.setdefault(k, (p, text))
 
@@ -176,6 +186,8 @@ def main():
             if loose(title) not in known_titles and loose(title) != loose(s["t"]):
                 new_alias_lines.append(f"{title}>{s['t']}"); known_titles.add(loose(title))
                 log["added_aliases"].append(f"{title} → {s['t']} (RCH renamed or relisted it)")
+            continue
+        if not works(HOST + p):
             continue
         if title in sheets:   # same title, new link: keep both visible but distinct
             title = f"{title} ({p.rstrip('/').split('/')[-1]})"
@@ -213,13 +225,16 @@ def main():
             log["unreadable"].append(f"{l['en']}: {e}"); continue
         for p, text in links_of(html, url):
             k = path_key(p)
-            is_tr = k.startswith("/kidsinfo/translated-fact-sheets/") and k not in index_keys and k.count("/") >= 4
+            # a translated sheet sits one level below a language folder: /kidsinfo/translated-fact-sheets/<Language>/<Sheet>/
+            is_tr = k.startswith("/kidsinfo/translated-fact-sheets/") and k not in index_keys and k.count("/") >= 5
             is_pdf = k.endswith(".pdf") and k.startswith("/uploadedfiles/")
             if not (is_tr or is_pdf) or (k in chrome and k in main_keys):
                 continue
             listed_tr.add((l["c"], k))
             if (l["c"], k) in tr_keys:
                 continue
+            if not works(HOST + p):
+                tr_keys.add((l["c"], k)); continue
             title = None
             for g in english_from_translation(p, text, [l["folder"]], all_pdf_prefixes + l["pdf"]):
                 lg = loose(g)
@@ -244,6 +259,7 @@ def main():
 
     # ---- link check and removals ----
     remove_sheet_titles, remove_tr = set(), set()
+    broken_now = []
     if not args.no_linkcheck:
         for s in list(sheets.values()):
             if not s.get("p"):
@@ -254,6 +270,7 @@ def main():
                     remove_sheet_titles.add(s["t"]); log["removed_sheets"].append(f"{s['t']} (HTTP {st}, no longer listed)")
                 else:
                     log["broken_kept"].append(f"{s['t']} (HTTP {st}, still listed by RCH)")
+                    broken_now.append(f"{HOST}{s['p']}|{s['t']}|HTTP {st}")
             time.sleep(0 if args.fixtures else 0.2)
         for r in translations:
             st = fx.status(r["url"])
@@ -263,6 +280,7 @@ def main():
                     log["removed_translations"].append(f"{r['lang']}: {r['title']} (HTTP {st})")
                 else:
                     log["broken_kept"].append(f"{r['lang']}: {r['title']} (HTTP {st})")
+                    broken_now.append(f"{r['url']}|{r['lang']}: {r['title']}|HTTP {st}")
             time.sleep(0 if args.fixtures else 0.2)
 
     # ---- write data ----
@@ -291,6 +309,10 @@ def main():
         tl += [f"# Added by monthly check {TODAY}"] + new_tr_lines
     (DATA / "translations.txt").write_text("\n".join(tl) + "\n", encoding="utf-8")
 
+    if not args.no_linkcheck:
+        (DATA / "broken.txt").write_text(
+            "# Links that were broken at the last monthly check. The app hides them; the next check re-tests them.\n"
+            + "\n".join(broken_now) + ("\n" if broken_now else ""), encoding="utf-8")
     meta["checked"] = TODAY
     save_meta(meta)
 
@@ -299,7 +321,8 @@ def main():
                 ("New translations", "added_translations"), ("New translated-only sheets", "new_translated_only"),
                 ("Removed (no longer listed by RCH and link broken)", "removed_sheets"),
                 ("Removed translations", "removed_translations"),
-                ("Broken links kept because RCH still lists them", "broken_kept"),
+                ("Broken links hidden from the app until they work again (RCH still lists them)", "broken_kept"),
+                ("New links not added because they don't work yet", "skipped_new"),
                 ("Pages that couldn't be read this time", "unreadable")]
     body = [f"## {TODAY}"]
     changed = False
